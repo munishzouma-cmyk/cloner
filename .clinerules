@@ -145,3 +145,10 @@ After inspection, create these files in `docs/research/`:
 3. `LAYOUT_ARCHITECTURE.md` — Page layouts, grid system, responsive behavior
 4. `INTERACTION_PATTERNS.md` — Animations, transitions, hover states
 5. `TECH_STACK_ANALYSIS.md` — What the site uses and our chosen equivalents
+
+
+## Cursor Cloud specific instructions
+- Dependencies install with `npm install` (lockfile is `package-lock.json`). Standard scripts live in `package.json` (`dev`, `build`, `lint`, `typecheck`, `check`).
+- Node: the repo pins Node 24 (`.nvmrc`, `engines`), but the Cloud VM's default `node` is v22 and it lints, typechecks, builds, and runs the app fine. The `npm warn EBADENGINE` message during `npm install` is expected and harmless here.
+- `npm install` on npm 11 prints an `allow-scripts` warning for `sharp`, `msw`, and `unrs-resolver` install scripts. These are not needed for `npm run dev`/`npm run build` of this template, so the warning can be ignored.
+- `npm run dev` starts the Turbopack dev server on port 3000. Until `/clone-website` is run, the app is a single placeholder page (`src/app/page.tsx`); editing that file hot-reloads in the browser.
