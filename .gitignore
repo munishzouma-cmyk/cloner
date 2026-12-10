@@ -47,3 +47,6 @@ next-env.d.ts
 
 # Local temp files
 temp/
+
+# Kundli Maker build output. The store zip is committed under extensions/kundli-maker/store/.
+extensions/kundli-maker/release/
