@@ -1,0 +1,22 @@
+{
+  "name": "kundli-maker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Private Vedic kundli Chrome extension. Birth details stay on the device.",
+  "type": "module",
+  "scripts": {
+    "cities": "node scripts/build-cities.mjs",
+    "icons": "node scripts/make-icons.mjs",
+    "test": "node --test test/engine.test.mjs",
+    "build": "node scripts/build.mjs",
+    "screenshot": "node scripts/screenshot.mjs"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "astronomy-engine": "^2.1.19"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "puppeteer-core": "^26.1.0"
+  }
+}

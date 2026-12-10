@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Chrome extension is plain JS and is linted by its own checks.
+    "extensions/**",
   ]),
 ]);
 

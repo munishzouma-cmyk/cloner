@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Kundli Maker",
+  "version": "1.0.0",
+  "description": "Private Vedic kundli from your birth date, time, and place. The chart is calculated on your device.",
+  "action": {
+    "default_title": "Open Kundli Maker",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": ["storage"]
+}
