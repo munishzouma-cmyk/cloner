@@ -1,0 +1,25 @@
+{
+  "name": "nursery-rhyme-shorts",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Vertical 3D-cartoon nursery rhyme YouTube Shorts rendered with Remotion",
+  "scripts": {
+    "audio": "python3 audio/build_audio.py",
+    "studio": "remotion studio src/index.ts",
+    "render:ek-mota-haathi": "remotion render src/index.ts EkMotaHaathi out/ek-mota-haathi.mp4 --codec h264 --crf 18",
+    "render:haathi-raja": "remotion render src/index.ts HaathiRaja out/haathi-raja.mp4 --codec h264 --crf 18",
+    "render": "npm run render:ek-mota-haathi && npm run render:haathi-raja",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.549",
+    "@remotion/google-fonts": "^4.0.549",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "typescript": "^7.0.2"
+  }
+}
