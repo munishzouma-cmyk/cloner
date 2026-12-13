@@ -1,127 +1,522 @@
 {
   "id": "haathi-raja",
   "title": "Haathi Raja Kahan Chale",
-  "bpm": 100,
+  "bpm": 90,
   "bars": 13,
-  "chords": ["C", "C", "G|C", "C", "G|C", "F", "G", "F", "G|C", "Am|F", "G", "F|G", "C|G"],
-  "energy": [3, 2, 2, 2, 2, 2, 3, 2, 3, 2, 3, 4, 2],
+  "chords": [
+    "C",
+    "C",
+    "G|C",
+    "C",
+    "G|C",
+    "F",
+    "G",
+    "F",
+    "G|C",
+    "Am|F",
+    "G",
+    "F|G",
+    "C|G"
+  ],
+  "energy": [
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    2,
+    3,
+    2,
+    3,
+    4,
+    2
+  ],
   "lines": [
-    { "bar": 1, "words": [
-      { "t": "हाथी", "r": "Haathi", "b": 0, "d": 1, "n": ["G4", "G4"] },
-      { "t": "राजा", "r": "raja", "b": 1, "d": 1, "n": ["E4", "G4"] },
-      { "t": "कहाँ", "r": "kahan", "b": 2, "d": 1, "n": ["A4", "G4"] },
-      { "t": "चले", "r": "chale?", "b": 3, "d": 1, "n": ["E4", "D4"] }
-    ] },
-    { "bar": 2, "words": [
-      { "t": "सूँड", "r": "Soond", "b": 0, "d": 0.75, "n": ["G4"] },
-      { "t": "हिलाकर", "r": "hilaakar", "b": 0.75, "d": 1.25, "n": ["G4", "A4", "G4"] },
-      { "t": "कहाँ", "r": "kahan", "b": 2, "d": 1, "n": ["E4", "G4"] },
-      { "t": "चले", "r": "chale?", "b": 3, "d": 1, "n": ["D4", "C4"] }
-    ] },
-    { "bar": 3, "words": [
-      { "t": "हाथी", "r": "Haathi", "b": 0, "d": 1, "n": ["G4", "G4"] },
-      { "t": "राजा", "r": "raja", "b": 1, "d": 1, "n": ["E4", "G4"] },
-      { "t": "कहाँ", "r": "kahan", "b": 2, "d": 1, "n": ["A4", "G4"] },
-      { "t": "चले", "r": "chale?", "b": 3, "d": 1, "n": ["E4", "D4"] }
-    ] },
-    { "bar": 4, "words": [
-      { "t": "सूँड", "r": "Soond", "b": 0, "d": 0.75, "n": ["G4"] },
-      { "t": "हिलाकर", "r": "hilaakar", "b": 0.75, "d": 1.25, "n": ["G4", "A4", "G4"] },
-      { "t": "कहाँ", "r": "kahan", "b": 2, "d": 1, "n": ["E4", "G4"] },
-      { "t": "चले", "r": "chale?", "b": 3, "d": 1, "n": ["D4", "C4"] }
-    ] },
-    { "bar": 5, "words": [
-      { "t": "मेरे", "r": "Mere", "b": 0, "d": 0.75, "n": ["E4", "F4"] },
-      { "t": "घर", "r": "ghar", "b": 0.75, "d": 0.25, "n": ["G4"] },
-      { "t": "भी", "r": "bhi", "b": 1, "d": 1, "n": ["A4"] },
-      { "t": "आओ", "r": "aao", "b": 2, "d": 1, "n": ["G4", "E4"] },
-      { "t": "ना", "r": "na", "b": 3, "d": 1, "n": ["G4"] }
-    ] },
-    { "bar": 6, "words": [
-      { "t": "हलवा", "r": "Halwa", "b": 0, "d": 1, "n": ["A4", "A4"] },
-      { "t": "पूरी", "r": "puri", "b": 1, "d": 1, "n": ["G4", "G4"] },
-      { "t": "खाओ", "r": "khao", "b": 2, "d": 1, "n": ["F4", "E4"] },
-      { "t": "ना", "r": "na!", "b": 3, "d": 1, "n": ["D4"] }
-    ] },
-    { "bar": 7, "words": [
-      { "t": "मेरे", "r": "Mere", "b": 0, "d": 0.75, "n": ["E4", "F4"] },
-      { "t": "घर", "r": "ghar", "b": 0.75, "d": 0.25, "n": ["G4"] },
-      { "t": "भी", "r": "bhi", "b": 1, "d": 1, "n": ["A4"] },
-      { "t": "आओ", "r": "aao", "b": 2, "d": 1, "n": ["G4", "E4"] },
-      { "t": "ना", "r": "na", "b": 3, "d": 1, "n": ["G4"] }
-    ] },
-    { "bar": 8, "words": [
-      { "t": "हलवा", "r": "Halwa", "b": 0, "d": 1, "n": ["A4", "A4"] },
-      { "t": "पूरी", "r": "puri", "b": 1, "d": 1, "n": ["G4", "G4"] },
-      { "t": "खाओ", "r": "khao", "b": 2, "d": 1, "n": ["E4", "D4"] },
-      { "t": "ना", "r": "na!", "b": 3, "d": 1, "n": ["C4"] }
-    ] },
-    { "bar": 9, "words": [
-      { "t": "आओ", "r": "Aao", "b": 0, "d": 1, "n": ["C5", "A4"] },
-      { "t": "बैठो", "r": "baitho", "b": 1, "d": 1, "n": ["G4", "E4"] },
-      { "t": "कुर्सी", "r": "kursi", "b": 2, "d": 1, "n": ["A4", "G4"] },
-      { "t": "पर", "r": "par", "b": 3, "d": 1, "n": ["F4"] }
-    ] },
-    { "bar": 10, "words": [
-      { "t": "कुर्सी", "r": "Kursi", "b": 0, "d": 1, "n": ["G4", "G4"] },
-      { "t": "बोली", "r": "boli", "b": 1, "d": 1, "n": ["E4", "G4"] },
-      { "t": "चटर", "r": "chatar", "b": 2, "d": 1, "n": ["C5", "A4"] },
-      { "t": "पटर", "r": "patar!", "b": 3, "d": 1, "n": ["G4", "E4"] }
-    ] },
-    { "bar": 11, "words": [
-      { "t": "चटर", "r": "Chatar", "b": 0, "d": 1, "n": ["C5", "C5"] },
-      { "t": "पटर", "r": "patar!", "b": 1, "d": 1, "n": ["A4", "A4"] },
-      { "t": "चटर", "r": "Chatar", "b": 2, "d": 1, "n": ["B4", "B4"] },
-      { "t": "पटर", "r": "patar!", "b": 3, "d": 1, "n": ["G4", "D5"] }
-    ] },
-    { "bar": 12, "words": [
-      { "t": "आओ", "r": "Aao", "b": 2, "d": 0.9, "n": ["C5", "A4"] },
-      { "t": "बैठो", "r": "baitho…", "b": 3, "d": 1, "n": ["G4", "B4"] }
-    ] }
+    {
+      "bar": 1,
+      "words": [
+        {
+          "t": "हाथी",
+          "r": "Haathi"
+        },
+        {
+          "t": "राजा",
+          "r": "raja"
+        },
+        {
+          "t": "कहाँ",
+          "r": "kahan"
+        },
+        {
+          "t": "चले",
+          "r": "chale?"
+        }
+      ]
+    },
+    {
+      "bar": 2,
+      "words": [
+        {
+          "t": "सूँड",
+          "r": "Soond"
+        },
+        {
+          "t": "हिलाकर",
+          "r": "hilaakar"
+        },
+        {
+          "t": "कहाँ",
+          "r": "kahan"
+        },
+        {
+          "t": "चले",
+          "r": "chale?"
+        }
+      ]
+    },
+    {
+      "bar": 3,
+      "words": [
+        {
+          "t": "हाथी",
+          "r": "Haathi"
+        },
+        {
+          "t": "राजा",
+          "r": "raja"
+        },
+        {
+          "t": "कहाँ",
+          "r": "kahan"
+        },
+        {
+          "t": "चले",
+          "r": "chale?"
+        }
+      ]
+    },
+    {
+      "bar": 4,
+      "words": [
+        {
+          "t": "सूँड",
+          "r": "Soond"
+        },
+        {
+          "t": "हिलाकर",
+          "r": "hilaakar"
+        },
+        {
+          "t": "कहाँ",
+          "r": "kahan"
+        },
+        {
+          "t": "चले",
+          "r": "chale?"
+        }
+      ]
+    },
+    {
+      "bar": 5,
+      "words": [
+        {
+          "t": "मेरे",
+          "r": "Mere"
+        },
+        {
+          "t": "घर",
+          "r": "ghar"
+        },
+        {
+          "t": "भी",
+          "r": "bhi"
+        },
+        {
+          "t": "आओ",
+          "r": "aao"
+        },
+        {
+          "t": "ना",
+          "r": "na"
+        }
+      ]
+    },
+    {
+      "bar": 6,
+      "words": [
+        {
+          "t": "हलवा",
+          "r": "Halwa"
+        },
+        {
+          "t": "पूरी",
+          "r": "puri"
+        },
+        {
+          "t": "खाओ",
+          "r": "khao"
+        },
+        {
+          "t": "ना",
+          "r": "na!"
+        }
+      ]
+    },
+    {
+      "bar": 7,
+      "words": [
+        {
+          "t": "मेरे",
+          "r": "Mere"
+        },
+        {
+          "t": "घर",
+          "r": "ghar"
+        },
+        {
+          "t": "भी",
+          "r": "bhi"
+        },
+        {
+          "t": "आओ",
+          "r": "aao"
+        },
+        {
+          "t": "ना",
+          "r": "na"
+        }
+      ]
+    },
+    {
+      "bar": 8,
+      "words": [
+        {
+          "t": "हलवा",
+          "r": "Halwa"
+        },
+        {
+          "t": "पूरी",
+          "r": "puri"
+        },
+        {
+          "t": "खाओ",
+          "r": "khao"
+        },
+        {
+          "t": "ना",
+          "r": "na!"
+        }
+      ]
+    },
+    {
+      "bar": 9,
+      "words": [
+        {
+          "t": "आओ",
+          "r": "Aao"
+        },
+        {
+          "t": "बैठो",
+          "r": "baitho"
+        },
+        {
+          "t": "कुर्सी",
+          "r": "kursi"
+        },
+        {
+          "t": "पर",
+          "r": "par"
+        }
+      ]
+    },
+    {
+      "bar": 10,
+      "words": [
+        {
+          "t": "कुर्सी",
+          "r": "Kursi"
+        },
+        {
+          "t": "बोली",
+          "r": "boli"
+        },
+        {
+          "t": "चटर",
+          "r": "chatar"
+        },
+        {
+          "t": "पटर",
+          "r": "patar!"
+        }
+      ]
+    },
+    {
+      "bar": 11,
+      "words": [
+        {
+          "t": "चटर",
+          "r": "Chatar"
+        },
+        {
+          "t": "पटर",
+          "r": "patar!"
+        },
+        {
+          "t": "चटर",
+          "r": "Chatar"
+        },
+        {
+          "t": "पटर",
+          "r": "patar!"
+        }
+      ]
+    },
+    {
+      "bar": 12,
+      "words": [
+        {
+          "t": "आओ",
+          "r": "Aao"
+        },
+        {
+          "t": "बैठो",
+          "r": "baitho…"
+        }
+      ],
+      "start": 2
+    }
   ],
   "shouts": [
-    { "beat": 0.4, "text": "अरे बाप रे!", "voice": "hi-IN-SwaraNeural", "pitch": 1.6, "layers": 1 },
-    { "beat": 48.6, "text": "अरे बाप रे!", "voice": "hi-IN-SwaraNeural", "pitch": 1.6, "layers": 1 },
-    { "beat": 49.4, "text": "हि हि हि हि!", "voice": "hi-IN-SwaraNeural", "pitch": 1.9, "layers": 2 }
+    {
+      "beat": 0.4,
+      "text": "अरे बाप रे!",
+      "voice": "hi-IN-SwaraNeural"
+    },
+    {
+      "beat": 48.6,
+      "text": "अरे बाप रे!",
+      "voice": "hi-IN-SwaraNeural"
+    },
+    {
+      "beat": 50.0,
+      "text": "हि हि हि हि!",
+      "voice": "hi-IN-SwaraNeural"
+    }
   ],
   "sfx": [
-    { "beat": 0, "type": "crack" },
-    { "beat": 0.15, "type": "thud" },
-    { "beat": 0.5, "type": "sparkle" },
-    { "beat": 2, "type": "rewind" },
-    { "beat": 3.6, "type": "whoosh" },
-    { "beat": 4, "type": "fanfare" },
-    { "beat": 4.5, "type": "stomp" }, { "beat": 5.5, "type": "stomp" }, { "beat": 6.5, "type": "stomp" },
-    { "beat": 7.7, "type": "whoosh" },
-    { "beat": 8.5, "type": "swish" }, { "beat": 9.5, "type": "swish" }, { "beat": 10.5, "type": "swish" },
-    { "beat": 11.7, "type": "whoosh" },
-    { "beat": 12.5, "type": "stomp" }, { "beat": 13.5, "type": "stomp" },
-    { "beat": 14, "type": "pop", "pitch": 1.2 },
-    { "beat": 15.7, "type": "whoosh" },
-    { "beat": 16.5, "type": "swish" }, { "beat": 17.5, "type": "swish" }, { "beat": 18.5, "type": "swish" },
-    { "beat": 19.7, "type": "whoosh" },
-    { "beat": 20.5, "type": "sparkle" },
-    { "beat": 23.7, "type": "whoosh" },
-    { "beat": 24, "type": "ding" },
-    { "beat": 24.1, "type": "sparkle" },
-    { "beat": 27.6, "type": "whoosh" },
-    { "beat": 28, "type": "ding", "pitch": 0.8 },
-    { "beat": 31.7, "type": "whoosh" },
-    { "beat": 32.5, "type": "munch" }, { "beat": 33.5, "type": "munch" }, { "beat": 34.5, "type": "munch" }, { "beat": 35.5, "type": "munch" },
-    { "beat": 35.7, "type": "whoosh" },
-    { "beat": 36.2, "type": "slide_in" },
-    { "beat": 38, "type": "drumroll" },
-    { "beat": 39.7, "type": "whoosh" },
-    { "beat": 40.5, "type": "boing", "pitch": 0.7 },
-    { "beat": 42, "type": "creak" }, { "beat": 43, "type": "creak", "pitch": 1.1 },
-    { "beat": 44, "type": "creak", "pitch": 1.0 }, { "beat": 45, "type": "creak", "pitch": 1.15 },
-    { "beat": 46, "type": "creak", "pitch": 1.25 }, { "beat": 47, "type": "creak", "pitch": 1.4 },
-    { "beat": 47.5, "type": "drumroll" },
-    { "beat": 48, "type": "crack" },
-    { "beat": 48.15, "type": "thud" },
-    { "beat": 48.5, "type": "sparkle" },
-    { "beat": 49.8, "type": "whoosh" },
-    { "beat": 50.2, "type": "slide_in" },
-    { "beat": 51.6, "type": "drumroll" }
+    {
+      "beat": 0,
+      "type": "crack"
+    },
+    {
+      "beat": 0.15,
+      "type": "thud"
+    },
+    {
+      "beat": 0.5,
+      "type": "sparkle"
+    },
+    {
+      "beat": 2,
+      "type": "rewind"
+    },
+    {
+      "beat": 3.6,
+      "type": "whoosh"
+    },
+    {
+      "beat": 4,
+      "type": "fanfare"
+    },
+    {
+      "beat": 4.5,
+      "type": "stomp"
+    },
+    {
+      "beat": 5.5,
+      "type": "stomp"
+    },
+    {
+      "beat": 6.5,
+      "type": "stomp"
+    },
+    {
+      "beat": 7.7,
+      "type": "whoosh"
+    },
+    {
+      "beat": 8.5,
+      "type": "swish"
+    },
+    {
+      "beat": 9.5,
+      "type": "swish"
+    },
+    {
+      "beat": 10.5,
+      "type": "swish"
+    },
+    {
+      "beat": 11.7,
+      "type": "whoosh"
+    },
+    {
+      "beat": 12.5,
+      "type": "stomp"
+    },
+    {
+      "beat": 13.5,
+      "type": "stomp"
+    },
+    {
+      "beat": 14,
+      "type": "pop",
+      "pitch": 1.2
+    },
+    {
+      "beat": 15.7,
+      "type": "whoosh"
+    },
+    {
+      "beat": 16.5,
+      "type": "swish"
+    },
+    {
+      "beat": 17.5,
+      "type": "swish"
+    },
+    {
+      "beat": 18.5,
+      "type": "swish"
+    },
+    {
+      "beat": 19.7,
+      "type": "whoosh"
+    },
+    {
+      "beat": 20.5,
+      "type": "sparkle"
+    },
+    {
+      "beat": 23.7,
+      "type": "whoosh"
+    },
+    {
+      "beat": 24,
+      "type": "ding"
+    },
+    {
+      "beat": 24.1,
+      "type": "sparkle"
+    },
+    {
+      "beat": 27.6,
+      "type": "whoosh"
+    },
+    {
+      "beat": 28,
+      "type": "ding",
+      "pitch": 0.8
+    },
+    {
+      "beat": 31.7,
+      "type": "whoosh"
+    },
+    {
+      "beat": 32.5,
+      "type": "munch"
+    },
+    {
+      "beat": 33.5,
+      "type": "munch"
+    },
+    {
+      "beat": 34.5,
+      "type": "munch"
+    },
+    {
+      "beat": 35.5,
+      "type": "munch"
+    },
+    {
+      "beat": 35.7,
+      "type": "whoosh"
+    },
+    {
+      "beat": 36.2,
+      "type": "slide_in"
+    },
+    {
+      "beat": 38,
+      "type": "drumroll"
+    },
+    {
+      "beat": 39.7,
+      "type": "whoosh"
+    },
+    {
+      "beat": 40.5,
+      "type": "boing",
+      "pitch": 0.7
+    },
+    {
+      "beat": 42,
+      "type": "creak"
+    },
+    {
+      "beat": 43,
+      "type": "creak",
+      "pitch": 1.1
+    },
+    {
+      "beat": 44,
+      "type": "creak",
+      "pitch": 1.0
+    },
+    {
+      "beat": 45,
+      "type": "creak",
+      "pitch": 1.15
+    },
+    {
+      "beat": 46,
+      "type": "creak",
+      "pitch": 1.25
+    },
+    {
+      "beat": 47,
+      "type": "creak",
+      "pitch": 1.4
+    },
+    {
+      "beat": 47.5,
+      "type": "drumroll"
+    },
+    {
+      "beat": 48,
+      "type": "crack"
+    },
+    {
+      "beat": 48.15,
+      "type": "thud"
+    },
+    {
+      "beat": 48.5,
+      "type": "sparkle"
+    },
+    {
+      "beat": 49.8,
+      "type": "whoosh"
+    },
+    {
+      "beat": 50.2,
+      "type": "slide_in"
+    },
+    {
+      "beat": 51.6,
+      "type": "drumroll"
+    }
   ]
 }

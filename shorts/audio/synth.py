@@ -264,14 +264,6 @@ def backing_track(song, total_sec):
     spb = 60.0 / song["bpm"]
     drums = np.zeros(int(total_sec * SR) + SR)
     music = np.zeros_like(drums)
-    melody = []
-    for ln in song["lines"]:
-        for w in ln["words"]:
-            beat0 = ln["bar"] * 4 + w["b"]
-            for k, n in enumerate(w["n"]):
-                melody.append((beat0 + w["d"] * k / len(w["n"]), n))
-    from singer import note_midi  # local import keeps synth usable standalone
-
     for bar, (cname, energy) in enumerate(zip(song["chords"], song["energy"])):
         halves = cname.split("|")
         for beat in range(4):
@@ -297,8 +289,6 @@ def backing_track(song, total_sec):
                 place(music, pad(ch, spb * 2), t0, 1.0)
         if bar + 1 < len(song["chords"]) and song["energy"][bar + 1] > energy:
             place(drums, sfx("drumroll")[: int(spb * SR)], (bar * 4 + 3) * spb, 0.7)
-    for beat, n in melody:
-        place(music, bell(note_midi(n) + 12, 0.5), beat * spb, 0.55)
     # kick sidechain duck on music
     duck = np.ones_like(music)
     nbeats = int(total_sec / spb) + 1

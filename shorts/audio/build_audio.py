@@ -1,4 +1,4 @@
-"""Builds the full soundtrack (sung vocals + backing track + SFX) for each song in src/songs."""
+"""Builds each song's soundtrack (recited vocals + backing track + SFX) and its caption word timings."""
 
 import json
 import os
@@ -10,51 +10,63 @@ import soundfile as sf
 from scipy.signal import fftconvolve
 
 sys.path.insert(0, os.path.dirname(__file__))
-from singer import SR, shout, sing_line  # noqa: E402
-from synth import backing_track, hp, place, sfx  # noqa: E402
+from synth import backing_track, hp, lp, place, sfx  # noqa: E402
+from voice import SR, shout, speak_line, speak_word  # noqa: E402
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SONGS = os.path.join(ROOT, "src", "songs")
+TIMING = os.path.join(ROOT, "src", "timing")
 OUT = os.path.join(ROOT, "public", "audio")
 STEMS = os.path.join(ROOT, ".cache", "stems")
 
 
-def reverb(x, sec=0.9, wet=0.18):
+def room(x, sec=0.5, wet=0.06):
     n = int(sec * SR)
-    ir = np.random.default_rng(3).standard_normal(n) * np.exp(-np.arange(n) / SR * 6.5)
-    ir = hp(ir, 400)
+    ir = hp(np.random.default_rng(3).standard_normal(n) * np.exp(-np.arange(n) / SR * 9), 500)
     y = fftconvolve(x, ir)[: len(x)]
     y *= np.sqrt(np.mean(x**2) + 1e-12) / (np.sqrt(np.mean(y**2)) + 1e-12)
     return x + wet * y
 
 
-def doubler(x, ms=17, gain=0.35):
-    d = int(ms / 1000 * SR)
-    y = np.zeros_like(x)
-    y[d:] = x[:-d]
-    return x + gain * y
+def presence(x):
+    """Gentle 2-5 kHz lift so consonants cut through the music."""
+    return x + 0.35 * hp(lp(x, 5000), 2000)
 
 
-def compress(x, thresh=0.25, ratio=3.0):
-    a = np.abs(x)
-    over = a > thresh
-    out = x.copy()
-    out[over] = np.sign(x[over]) * (thresh + (a[over] - thresh) / ratio)
-    return out
+def duck_curve(vox, depth):
+    env = lp(np.abs(vox), 6)
+    env = np.clip(env / (np.percentile(env, 99) + 1e-9), 0, 1)
+    return 1 - depth * env
+
+
+def norm(x, peak):
+    return x * (peak / (np.abs(x).max() + 1e-9))
 
 
 def build(song_id):
     song = json.load(open(os.path.join(SONGS, song_id + ".json")))
     spb = 60.0 / song["bpm"]
-    total = song["bars"] * 4 * spb
+    bar_sec = 4 * spb
+    total = song["bars"] * bar_sec
     n = int(total * SR)
 
     vox = np.zeros(n + SR)
+    timing = {}
     for ln in song["lines"]:
-        sing_line(ln["words"], ln["bar"] * 4 * spb, spb, vox)
+        t0 = ln["bar"] * bar_sec
+        if ln.get("kind") == "count":
+            for w in ln["words"]:
+                speak_word(w["t"], t0 + w["b"] * spb, vox, pitch="+40Hz")
+            timing[str(ln["bar"])] = [w["b"] for w in ln["words"]] + [ln["words"][-1]["b"] + 0.7]
+            continue
+        start = t0 + ln.get("start", 0) * spb
+        onsets, end = speak_line(ln["words"], start, (ln["bar"] + 1) * bar_sec - start, vox)
+        # word onsets followed by the line's end, in beats from the start of the bar
+        timing[str(ln["bar"])] = [round((o - t0) / spb, 3) for o in onsets + [end]]
+
     shouts = np.zeros_like(vox)
     for s in song.get("shouts", []):
-        shout(s["text"], s["beat"] * spb, shouts, s["voice"], pitch=s.get("pitch", 1.6), layers=s.get("layers", 1))
+        shout(s["text"], s["beat"] * spb, shouts, voice=s["voice"])
 
     fx = np.zeros_like(vox)
     for e in song["sfx"]:
@@ -65,44 +77,42 @@ def build(song_id):
 
     if song_id == "haathi-raja":
         # tape-stop feel during the flash-forward rewind in bar 0
-        t = np.arange(len(music)) / SR
-        g = np.ones_like(t)
-        a, b = 2 * spb, 4 * spb
-        m = (t >= a) & (t < b)
-        g[m] = 0.15
+        g = np.ones(len(music))
+        a, b = int(2 * spb * SR), int(4 * spb * SR)
         ramp = int(0.08 * SR)
-        ia = int(a * SR)
-        g[ia - ramp : ia] = np.linspace(1, 0.15, ramp)
+        g[a:b] = 0.15
+        g[a - ramp : a] = np.linspace(1, 0.15, ramp)
         drums *= g
         music *= g
 
-    vox = compress(reverb(doubler(vox)), 0.3, 2.5)
-    shouts = reverb(shouts, wet=0.12)
+    vox = room(presence(vox))
+    all_vox = vox + shouts
+    music *= duck_curve(all_vox, 0.5)
+    drums *= duck_curve(all_vox, 0.3)
 
-    def norm(x, peak):
-        return x * (peak / (np.abs(x).max() + 1e-9))
-
-    mix = (norm(vox, 0.9) * 1.0 + norm(shouts, 0.8) * 0.85 + norm(fx, 0.75) * 0.5
-           + norm(drums, 0.7) * 0.42 + norm(music, 0.7) * 0.36)
-    mix = mix[:n]
-    # loop-friendly: tiny fades so the wrap point never clicks
+    mix = (norm(vox, 0.9) * 1.0 + norm(shouts, 0.8) * 0.8 + norm(fx, 0.75) * 0.42
+           + norm(drums, 0.7) * 0.34 + norm(music, 0.7) * 0.28)[:n]
     f = int(0.006 * SR)
     mix[:f] *= np.linspace(0, 1, f)
     mix[-f:] *= np.linspace(1, 0, f)
 
     os.makedirs(STEMS, exist_ok=True)
     os.makedirs(OUT, exist_ok=True)
+    os.makedirs(TIMING, exist_ok=True)
     for name, x in [("vox", vox), ("shouts", shouts), ("fx", fx), ("drums", drums), ("music", music)]:
         sf.write(os.path.join(STEMS, f"{song_id}-{name}.wav"), norm(x[:n], 0.9), SR)
     raw = os.path.join(STEMS, f"{song_id}-mix-raw.wav")
-    sf.write(raw, np.tanh(mix * 1.2) / 1.2, SR)
+    sf.write(raw, np.tanh(mix * 1.1) / 1.1, SR)
     final = os.path.join(OUT, f"{song_id}.wav")
     subprocess.run(
         ["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-af",
          "loudnorm=I=-14:TP=-1.0:LRA=9", "-ar", str(SR), "-ac", "2", final],
         check=True,
     )
-    print(f"{song_id}: {total:.2f}s -> {final}")
+    with open(os.path.join(TIMING, f"{song_id}.json"), "w") as fh:
+        json.dump(timing, fh, ensure_ascii=False, indent=1)
+        fh.write("\n")
+    print(f"{song_id}: {song['bpm']} BPM, {total:.2f}s -> {final}")
 
 
 if __name__ == "__main__":
