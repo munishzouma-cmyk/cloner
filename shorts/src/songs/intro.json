@@ -1,0 +1,120 @@
+{
+  "id": "intro",
+  "title": "Golu Intro",
+  "bpm": 90,
+  "bars": 4,
+  "chords": [
+    "C",
+    "F",
+    "G",
+    "C"
+  ],
+  "energy": [
+    2,
+    2,
+    3,
+    4
+  ],
+  "lines": [
+    {
+      "bar": 0,
+      "words": [
+        {
+          "t": "नमस्ते",
+          "r": "Namaste"
+        },
+        {
+          "t": "बच्चों!",
+          "r": "bachchon!"
+        }
+      ]
+    },
+    {
+      "bar": 1,
+      "words": [
+        {
+          "t": "मैं",
+          "r": "Main"
+        },
+        {
+          "t": "हूँ",
+          "r": "hoon"
+        },
+        {
+          "t": "गोलू!",
+          "r": "Golu!"
+        }
+      ]
+    },
+    {
+      "bar": 2,
+      "words": [
+        {
+          "t": "आओ",
+          "r": "Aao"
+        },
+        {
+          "t": "मिलकर",
+          "r": "milkar"
+        },
+        {
+          "t": "गाएं!",
+          "r": "gaayein!"
+        }
+      ]
+    }
+  ],
+  "shouts": [
+    {
+      "beat": 14.2,
+      "text": "Yay!",
+      "voice": "en-IN-NeerjaExpressiveNeural"
+    }
+  ],
+  "sfx": [
+    {
+      "beat": 0,
+      "type": "pop"
+    },
+    {
+      "beat": 0.4,
+      "type": "sparkle"
+    },
+    {
+      "beat": 4,
+      "type": "pop",
+      "pitch": 1.2
+    },
+    {
+      "beat": 4.5,
+      "type": "pop",
+      "pitch": 1.35
+    },
+    {
+      "beat": 5,
+      "type": "pop",
+      "pitch": 1.5
+    },
+    {
+      "beat": 5.5,
+      "type": "pop",
+      "pitch": 1.65
+    },
+    {
+      "beat": 8,
+      "type": "boing"
+    },
+    {
+      "beat": 11.6,
+      "type": "whoosh"
+    },
+    {
+      "beat": 12,
+      "type": "fanfare"
+    },
+    {
+      "beat": 12.2,
+      "type": "sparkle"
+    }
+  ]
+}

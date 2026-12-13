@@ -1,0 +1,30 @@
+{
+  "name": "nursery-rhyme-shorts",
+  "version": "0.1.0",
+  "private": true,
+  "description": "3D-cartoon Hindi nursery rhyme YouTube videos (1920x1080) and Shorts (1080x1920) rendered with Remotion",
+  "scripts": {
+    "audio": "python3 audio/build_audio.py",
+    "studio": "remotion studio src/index.ts",
+    "render:video": "remotion render src/index.ts GoluRhymes out/golu-rhymes-1080p.mp4 --codec h264 --crf 18",
+    "render:ek-mota-haathi-wide": "remotion render src/index.ts EkMotaHaathiWide out/ek-mota-haathi-1080p.mp4 --codec h264 --crf 18",
+    "render:chanda-mama-wide": "remotion render src/index.ts ChandaMamaWide out/chanda-mama-1080p.mp4 --codec h264 --crf 18",
+    "render:haathi-raja-wide": "remotion render src/index.ts HaathiRajaWide out/haathi-raja-1080p.mp4 --codec h264 --crf 18",
+    "render:ek-mota-haathi": "remotion render src/index.ts EkMotaHaathi out/ek-mota-haathi.mp4 --codec h264 --crf 18",
+    "render:haathi-raja": "remotion render src/index.ts HaathiRaja out/haathi-raja.mp4 --codec h264 --crf 18",
+    "render:shorts": "npm run render:ek-mota-haathi && npm run render:haathi-raja",
+    "render": "npm run render:video",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.549",
+    "@remotion/google-fonts": "^4.0.549",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "typescript": "^7.0.2"
+  }
+}

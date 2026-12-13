@@ -1,0 +1,100 @@
+{
+  "id": "outro",
+  "title": "Golu Outro",
+  "bpm": 90,
+  "bars": 4,
+  "chords": [
+    "F",
+    "G",
+    "C",
+    "C"
+  ],
+  "energy": [
+    2,
+    2,
+    3,
+    2
+  ],
+  "lines": [
+    {
+      "bar": 0,
+      "words": [
+        {
+          "t": "मज़ा",
+          "r": "Mazaa"
+        },
+        {
+          "t": "आया",
+          "r": "aaya"
+        },
+        {
+          "t": "ना?",
+          "r": "na?"
+        }
+      ]
+    },
+    {
+      "bar": 1,
+      "words": [
+        {
+          "t": "फिर",
+          "r": "Phir"
+        },
+        {
+          "t": "मिलेंगे!",
+          "r": "milenge!"
+        }
+      ]
+    },
+    {
+      "bar": 2,
+      "words": [
+        {
+          "t": "बाय",
+          "r": "Bye"
+        },
+        {
+          "t": "बाय!",
+          "r": "bye!"
+        }
+      ]
+    }
+  ],
+  "shouts": [],
+  "sfx": [
+    {
+      "beat": 0,
+      "type": "whoosh"
+    },
+    {
+      "beat": 0.3,
+      "type": "sparkle"
+    },
+    {
+      "beat": 4,
+      "type": "boing"
+    },
+    {
+      "beat": 8,
+      "type": "pop"
+    },
+    {
+      "beat": 8.5,
+      "type": "pop",
+      "pitch": 1.3
+    },
+    {
+      "beat": 12,
+      "type": "ding"
+    },
+    {
+      "beat": 13,
+      "type": "pop",
+      "pitch": 1.2
+    },
+    {
+      "beat": 14,
+      "type": "sparkle"
+    }
+  ]
+}
