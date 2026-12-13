@@ -3,7 +3,8 @@ import { AbsoluteFill, Img, staticFile } from "remotion";
 import { HEIGHT, WIDTH } from "../lib/timing";
 import { useLayout, wideView } from "../lib/layout";
 
-export type BgName = "bg_jungle" | "bg_clearing" | "bg_village" | "bg_room";
+/** "bg_night" exists only as a wide (16:9) background. */
+export type BgName = "bg_jungle" | "bg_clearing" | "bg_village" | "bg_room" | "bg_night";
 
 /** Full-bleed background with its own (slower) parallax zoom. */
 export const Background: React.FC<{ name: BgName; zoom?: number; x?: number; y?: number; blur?: number }> = ({

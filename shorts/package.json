@@ -8,6 +8,7 @@
     "studio": "remotion studio src/index.ts",
     "render:video": "remotion render src/index.ts GoluRhymes out/golu-rhymes-1080p.mp4 --codec h264 --crf 18",
     "render:ek-mota-haathi-wide": "remotion render src/index.ts EkMotaHaathiWide out/ek-mota-haathi-1080p.mp4 --codec h264 --crf 18",
+    "render:chanda-mama-wide": "remotion render src/index.ts ChandaMamaWide out/chanda-mama-1080p.mp4 --codec h264 --crf 18",
     "render:haathi-raja-wide": "remotion render src/index.ts HaathiRajaWide out/haathi-raja-1080p.mp4 --codec h264 --crf 18",
     "render:ek-mota-haathi": "remotion render src/index.ts EkMotaHaathi out/ek-mota-haathi.mp4 --codec h264 --crf 18",
     "render:haathi-raja": "remotion render src/index.ts HaathiRaja out/haathi-raja.mp4 --codec h264 --crf 18",

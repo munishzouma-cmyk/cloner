@@ -1,0 +1,606 @@
+{
+  "id": "chanda-mama",
+  "title": "Chanda Mama Door Ke",
+  "bpm": 80,
+  "bars": 17,
+  "chords": [
+    "C",
+    "C",
+    "F|C",
+    "G",
+    "C",
+    "Am",
+    "Dm|G",
+    "F",
+    "G|C",
+    "F",
+    "G|C",
+    "C",
+    "F|C",
+    "G",
+    "C",
+    "F|G",
+    "C"
+  ],
+  "energy": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    2,
+    3,
+    2,
+    3,
+    3,
+    3,
+    3,
+    4,
+    2,
+    2
+  ],
+  "lines": [
+    {
+      "bar": 1,
+      "words": [
+        {
+          "t": "चंदा",
+          "r": "Chanda"
+        },
+        {
+          "t": "मामा",
+          "r": "mama"
+        },
+        {
+          "t": "दूर",
+          "r": "door"
+        },
+        {
+          "t": "के",
+          "r": "ke"
+        }
+      ]
+    },
+    {
+      "bar": 2,
+      "words": [
+        {
+          "t": "पुए",
+          "r": "Pue"
+        },
+        {
+          "t": "पकाएं",
+          "r": "pakaayein"
+        },
+        {
+          "t": "बूर",
+          "r": "boor"
+        },
+        {
+          "t": "के",
+          "r": "ke"
+        }
+      ]
+    },
+    {
+      "bar": 3,
+      "words": [
+        {
+          "t": "आप",
+          "r": "Aap"
+        },
+        {
+          "t": "खाएं",
+          "r": "khaayein"
+        },
+        {
+          "t": "थाली",
+          "r": "thaali"
+        },
+        {
+          "t": "में",
+          "r": "mein"
+        }
+      ]
+    },
+    {
+      "bar": 4,
+      "words": [
+        {
+          "t": "मुन्ने",
+          "r": "Munne"
+        },
+        {
+          "t": "को",
+          "r": "ko"
+        },
+        {
+          "t": "दें",
+          "r": "dein"
+        },
+        {
+          "t": "प्याली",
+          "r": "pyaali"
+        },
+        {
+          "t": "में",
+          "r": "mein"
+        }
+      ]
+    },
+    {
+      "bar": 5,
+      "words": [
+        {
+          "t": "प्याली",
+          "r": "Pyaali"
+        },
+        {
+          "t": "गई",
+          "r": "gayi"
+        },
+        {
+          "t": "टूट",
+          "r": "toot"
+        }
+      ]
+    },
+    {
+      "bar": 6,
+      "words": [
+        {
+          "t": "मुन्ना",
+          "r": "Munna"
+        },
+        {
+          "t": "गया",
+          "r": "gaya"
+        },
+        {
+          "t": "रूठ",
+          "r": "rooth"
+        }
+      ]
+    },
+    {
+      "bar": 7,
+      "words": [
+        {
+          "t": "लाएंगे",
+          "r": "Laayenge"
+        },
+        {
+          "t": "नई",
+          "r": "nayi"
+        },
+        {
+          "t": "प्यालियां",
+          "r": "pyaaliyaan"
+        }
+      ]
+    },
+    {
+      "bar": 8,
+      "words": [
+        {
+          "t": "बजा",
+          "r": "Baja"
+        },
+        {
+          "t": "बजा",
+          "r": "baja"
+        },
+        {
+          "t": "के",
+          "r": "ke"
+        },
+        {
+          "t": "तालियां",
+          "r": "taaliyaan"
+        }
+      ]
+    },
+    {
+      "bar": 9,
+      "words": [
+        {
+          "t": "मुन्ने",
+          "r": "Munne"
+        },
+        {
+          "t": "को",
+          "r": "ko"
+        },
+        {
+          "t": "मनाएंगे",
+          "r": "manaayenge"
+        }
+      ]
+    },
+    {
+      "bar": 10,
+      "words": [
+        {
+          "t": "हम",
+          "r": "Hum"
+        },
+        {
+          "t": "दूध",
+          "r": "doodh"
+        },
+        {
+          "t": "मलाई",
+          "r": "malaai"
+        },
+        {
+          "t": "खाएंगे",
+          "r": "khaayenge"
+        }
+      ]
+    },
+    {
+      "bar": 11,
+      "words": [
+        {
+          "t": "चंदा",
+          "r": "Chanda"
+        },
+        {
+          "t": "मामा",
+          "r": "mama"
+        },
+        {
+          "t": "दूर",
+          "r": "door"
+        },
+        {
+          "t": "के",
+          "r": "ke"
+        }
+      ]
+    },
+    {
+      "bar": 12,
+      "words": [
+        {
+          "t": "पुए",
+          "r": "Pue"
+        },
+        {
+          "t": "पकाएं",
+          "r": "pakaayein"
+        },
+        {
+          "t": "बूर",
+          "r": "boor"
+        },
+        {
+          "t": "के",
+          "r": "ke"
+        }
+      ]
+    },
+    {
+      "bar": 13,
+      "words": [
+        {
+          "t": "आप",
+          "r": "Aap"
+        },
+        {
+          "t": "खाएं",
+          "r": "khaayein"
+        },
+        {
+          "t": "थाली",
+          "r": "thaali"
+        },
+        {
+          "t": "में",
+          "r": "mein"
+        }
+      ]
+    },
+    {
+      "bar": 14,
+      "words": [
+        {
+          "t": "मुन्ने",
+          "r": "Munne"
+        },
+        {
+          "t": "को",
+          "r": "ko"
+        },
+        {
+          "t": "दें",
+          "r": "dein"
+        },
+        {
+          "t": "प्याली",
+          "r": "pyaali"
+        },
+        {
+          "t": "में",
+          "r": "mein"
+        }
+      ]
+    },
+    {
+      "bar": 15,
+      "words": [
+        {
+          "t": "टाटा",
+          "r": "Tata"
+        },
+        {
+          "t": "चंदा",
+          "r": "Chanda"
+        },
+        {
+          "t": "मामा!",
+          "r": "Mama!"
+        }
+      ]
+    }
+  ],
+  "shouts": [
+    {
+      "beat": 1.6,
+      "text": "वाह!",
+      "voice": "hi-IN-SwaraNeural"
+    },
+    {
+      "beat": 26.9,
+      "text": "उहूँ!",
+      "voice": "hi-IN-SwaraNeural"
+    },
+    {
+      "beat": 65.0,
+      "text": "शुभ रात्रि!",
+      "voice": "hi-IN-SwaraNeural"
+    }
+  ],
+  "sfx": [
+    {
+      "beat": 0,
+      "type": "sparkle"
+    },
+    {
+      "beat": 0.3,
+      "type": "slide_up"
+    },
+    {
+      "beat": 2,
+      "type": "ding"
+    },
+    {
+      "beat": 3.2,
+      "type": "sparkle"
+    },
+    {
+      "beat": 4,
+      "type": "whoosh"
+    },
+    {
+      "beat": 4.3,
+      "type": "sparkle"
+    },
+    {
+      "beat": 8,
+      "type": "sizzle"
+    },
+    {
+      "beat": 9,
+      "type": "pop",
+      "pitch": 1.3
+    },
+    {
+      "beat": 10,
+      "type": "pop",
+      "pitch": 1.5
+    },
+    {
+      "beat": 11,
+      "type": "pop",
+      "pitch": 1.7
+    },
+    {
+      "beat": 12.8,
+      "type": "munch"
+    },
+    {
+      "beat": 13.8,
+      "type": "munch"
+    },
+    {
+      "beat": 14.8,
+      "type": "munch"
+    },
+    {
+      "beat": 16.4,
+      "type": "whoosh"
+    },
+    {
+      "beat": 18,
+      "type": "ding"
+    },
+    {
+      "beat": 18.1,
+      "type": "sparkle"
+    },
+    {
+      "beat": 20.3,
+      "type": "slide_down"
+    },
+    {
+      "beat": 21.35,
+      "type": "crack"
+    },
+    {
+      "beat": 21.4,
+      "type": "glass"
+    },
+    {
+      "beat": 21.45,
+      "type": "thud"
+    },
+    {
+      "beat": 24.2,
+      "type": "slide_down",
+      "pitch": 0.8
+    },
+    {
+      "beat": 28,
+      "type": "whoosh"
+    },
+    {
+      "beat": 28.5,
+      "type": "boing"
+    },
+    {
+      "beat": 29,
+      "type": "pop",
+      "pitch": 1.2
+    },
+    {
+      "beat": 29.5,
+      "type": "pop",
+      "pitch": 1.4
+    },
+    {
+      "beat": 30,
+      "type": "pop",
+      "pitch": 1.6
+    },
+    {
+      "beat": 32,
+      "type": "clap"
+    },
+    {
+      "beat": 33,
+      "type": "clap"
+    },
+    {
+      "beat": 34,
+      "type": "clap"
+    },
+    {
+      "beat": 35,
+      "type": "clap"
+    },
+    {
+      "beat": 35.5,
+      "type": "clap"
+    },
+    {
+      "beat": 37.5,
+      "type": "pop_out"
+    },
+    {
+      "beat": 37.6,
+      "type": "sparkle"
+    },
+    {
+      "beat": 38,
+      "type": "ding"
+    },
+    {
+      "beat": 40,
+      "type": "fanfare"
+    },
+    {
+      "beat": 40.2,
+      "type": "sparkle"
+    },
+    {
+      "beat": 41.5,
+      "type": "munch"
+    },
+    {
+      "beat": 42.5,
+      "type": "munch"
+    },
+    {
+      "beat": 44,
+      "type": "whoosh"
+    },
+    {
+      "beat": 44.3,
+      "type": "sparkle"
+    },
+    {
+      "beat": 48,
+      "type": "sizzle"
+    },
+    {
+      "beat": 49,
+      "type": "pop",
+      "pitch": 1.3
+    },
+    {
+      "beat": 50,
+      "type": "pop",
+      "pitch": 1.5
+    },
+    {
+      "beat": 51,
+      "type": "pop",
+      "pitch": 1.7
+    },
+    {
+      "beat": 52.8,
+      "type": "munch"
+    },
+    {
+      "beat": 53.8,
+      "type": "munch"
+    },
+    {
+      "beat": 54.8,
+      "type": "munch"
+    },
+    {
+      "beat": 56,
+      "type": "clap"
+    },
+    {
+      "beat": 57,
+      "type": "clap"
+    },
+    {
+      "beat": 58,
+      "type": "clap"
+    },
+    {
+      "beat": 59,
+      "type": "clap"
+    },
+    {
+      "beat": 58,
+      "type": "ding"
+    },
+    {
+      "beat": 60.3,
+      "type": "sparkle"
+    },
+    {
+      "beat": 63.5,
+      "type": "whoosh"
+    },
+    {
+      "beat": 64.5,
+      "type": "ding"
+    },
+    {
+      "beat": 65.5,
+      "type": "sparkle"
+    },
+    {
+      "beat": 67,
+      "type": "sparkle"
+    }
+  ]
+}

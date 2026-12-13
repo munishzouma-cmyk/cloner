@@ -245,6 +245,20 @@ def sfx(kind, pitch=1.0):
         t = t_(0.5)
         n = bp(rng.standard_normal(len(t)), 200, 1500) * np.sin(np.pi * t / 0.5) * 0.3
         return n + sfx("boing", 1.6)[: len(t)] * 0.3 * (t > 0.3)
+    if kind == "clap":
+        return clap() * 1.3
+    if kind == "sizzle":
+        d = 1.2
+        t = t_(d)
+        y = hp(rng.standard_normal(len(t)), 3000) * 0.06
+        pops = rng.random(len(t)) < 40 / SR
+        y += hp(np.convolve(pops.astype(float), np.exp(-np.arange(200) / 25), "same"), 2000) * 0.5
+        return y * np.minimum(1, t / 0.05) * np.minimum(1, (d - t) / 0.3)
+    if kind == "glass":
+        t = t_(0.6)
+        y = sum(np.sin(2 * np.pi * f * p * t) * np.exp(-t * (9 + k * 3)) for k, f in enumerate([1850, 2630, 3720, 4410]))
+        n = hp(rng.standard_normal(len(t)), 2500) * np.exp(-t * 30)
+        return (0.18 * y + 0.5 * n) * 0.7
     raise ValueError(kind)
 
 

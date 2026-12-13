@@ -13,7 +13,14 @@ export type SpriteName =
   | "spider"
   | "bunny_invite"
   | "halwa_puri"
-  | "chair";
+  | "chair"
+  | "moon_happy"
+  | "moon_cook"
+  | "moon_thali"
+  | "golu_cup"
+  | "golu_sad"
+  | "cup"
+  | "bunny_clap";
 
 export type SpriteProps = {
   name: SpriteName;
@@ -31,6 +38,8 @@ export type SpriteProps = {
   shadow?: boolean;
   clip?: string;
   z?: number;
+  /** Extra CSS drop-shadow used as a soft glow (e.g. the moon). */
+  glow?: string;
 };
 
 export const Sprite: React.FC<SpriteProps> = ({
@@ -48,11 +57,12 @@ export const Sprite: React.FC<SpriteProps> = ({
   shadow = true,
   clip,
   z,
+  glow,
 }) => {
   if (scale <= 0.001 || opacity <= 0.001) return null;
   const filters = [
     hue ? `hue-rotate(${hue}deg) saturate(1.12)` : "",
-    "drop-shadow(0px 14px 16px rgba(30,20,60,0.28))",
+    glow ? `drop-shadow(0 0 40px ${glow})` : "drop-shadow(0px 14px 16px rgba(30,20,60,0.28))",
   ]
     .filter(Boolean)
     .join(" ");
