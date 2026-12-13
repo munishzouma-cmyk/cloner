@@ -1,6 +1,6 @@
 import React from "react";
-import { AbsoluteFill, interpolate } from "remotion";
-import { HEIGHT, WIDTH, pop } from "../lib/timing";
+import { AbsoluteFill, interpolate, useVideoConfig } from "remotion";
+import { pop } from "../lib/timing";
 import { FONT, Outlined } from "./Text";
 
 const RINGS = ["#FFD23F", "#FF4D8D", "#3EC1F3", "#7CE577", "#B57BFF"];
@@ -13,13 +13,16 @@ export const BurstWipe: React.FC<{ f: number; at: number; variant?: number; x?: 
   f,
   at,
   variant = 0,
-  x = WIDTH / 2,
-  y = HEIGHT / 2,
+  x,
+  y,
 }) => {
+  const { width, height } = useVideoConfig();
+  const cx = x ?? width / 2;
+  const cy = y ?? height / 2;
   const half = 7;
   if (f < at - half || f > at + half) return null;
   const k = f < at ? interpolate(f, [at - half, at], [0, 1]) : interpolate(f, [at, at + half], [1, 0]);
-  const maxR = Math.hypot(WIDTH, HEIGHT);
+  const maxR = Math.hypot(width, height);
   const colors = RINGS.slice(variant % RINGS.length).concat(RINGS.slice(0, variant % RINGS.length));
   return (
     <AbsoluteFill style={{ pointerEvents: "none" }}>
@@ -32,8 +35,8 @@ export const BurstWipe: React.FC<{ f: number; at: number; variant?: number; x?: 
             key={i}
             style={{
               position: "absolute",
-              left: x - r,
-              top: y - r,
+              left: cx - r,
+              top: cy - r,
               width: r * 2,
               height: r * 2,
               borderRadius: "50%",
@@ -92,6 +95,7 @@ export const CountBadge: React.FC<{ f: number; n: number; changedAt: number; x?:
 
 /** VHS-style rewind overlay for the flash-forward hook. */
 export const Rewind: React.FC<{ f: number; start: number; end: number }> = ({ f, start, end }) => {
+  const { height } = useVideoConfig();
   if (f < start || f > end) return null;
   const t = f - start;
   return (
@@ -107,13 +111,13 @@ export const Rewind: React.FC<{ f: number; start: number; end: number }> = ({ f,
           position: "absolute",
           left: 0,
           right: 0,
-          top: ((t * 90) % (HEIGHT + 200)) - 100,
+          top: ((t * 90) % (height + 200)) - 100,
           height: 70,
           background: "rgba(255,255,255,0.25)",
           filter: "blur(6px)",
         }}
       />
-      <div style={{ position: "absolute", left: 70, top: 1280, display: "flex", alignItems: "center", gap: 18 }}>
+      <div style={{ position: "absolute", left: 70, top: height * 0.667, display: "flex", alignItems: "center", gap: 18 }}>
         <span style={{ fontFamily: FONT, fontWeight: 800, fontSize: 110, color: "#fff", textShadow: "0 0 20px #00E5FF" }}>
           ◀◀
         </span>

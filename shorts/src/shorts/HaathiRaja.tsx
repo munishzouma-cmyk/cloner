@@ -1,11 +1,13 @@
 import React from "react";
 import { AbsoluteFill, Audio, staticFile } from "remotion";
 import songJson from "../songs/haathi-raja.json";
+import timing from "../timing/haathi-raja.json";
 import { Background, Camera, Grade } from "../components/Stage";
 import { Sprite } from "../components/Sprite";
 import { Confetti, DizzyStars, Dust, Hearts, Sparkles, Sunburst } from "../components/Particles";
 import { BurstWipe, Rewind } from "../components/Fx";
 import { Captions, HookTitle, Outlined } from "../components/Text";
+import { LayoutProvider, PORTRAIT, World, useL } from "../lib/layout";
 import { Song } from "../lib/song";
 import { BAR, BEAT, bar, easeOut, hop, pop, prog, punch, shake, squash, sway, useBeatClock } from "../lib/timing";
 
@@ -17,11 +19,13 @@ const WOOD = ["#C0392B", "#E74C3C", "#F4D03F", "#A0522D", "#16A085"];
 const CRUMBS = ["#F5B041", "#DC7633", "#F8C471", "#FAD7A0"];
 
 const CUTS = [bar(1), bar(5), bar(7), bar(9)];
+const WIDE = { wide: true, x0: -420, y0: 690 };
 
 const lastBeat = (f: number) => f - (((f % BEAT) + BEAT) % BEAT);
 
 /** The chair-breaking gag as a pure function of local time `t`, so it can also play in reverse. */
 const Crash: React.FC<{ t: number; golu?: boolean }> = ({ t, golu = true }) => {
+  const pick = useL();
   const fly = prog(t, 0, 16, easeOut);
   const fall = prog(t, 0, 6);
   const land = t >= 6 ? pop(t, 6, 5, 220) : 0;
@@ -66,9 +70,7 @@ const Crash: React.FC<{ t: number; golu?: boolean }> = ({ t, golu = true }) => {
         <div
           style={{
             position: "absolute",
-            left: 0,
-            right: 0,
-            top: 700,
+            ...pick<React.CSSProperties>({ left: 0, right: 0, top: 700 }, { left: -320, width: 720, top: 960 }),
             display: "flex",
             justifyContent: "center",
             transform: `scale(${pop(t, 1, 6, 300)}) rotate(-10deg)`,
@@ -119,9 +121,14 @@ const Cracks: React.FC<{ amount: number }> = ({ amount }) => {
 
 const Spotlight: React.FC<{ on: number }> = ({ on }) =>
   on > 0 ? (
-    <AbsoluteFill
+    <div
       style={{
-        background: "radial-gradient(ellipse 420px 620px at 540px 1420px, rgba(255,250,210,0.0) 40%, rgba(20,0,40,0.45) 100%)",
+        position: "absolute",
+        left: -1000,
+        top: -1000,
+        width: 3080,
+        height: 3920,
+        background: "radial-gradient(ellipse 420px 620px at 1540px 2420px, rgba(255,250,210,0.0) 40%, rgba(20,0,40,0.45) 100%)",
         opacity: on,
       }}
     />
@@ -130,6 +137,9 @@ const Spotlight: React.FC<{ on: number }> = ({ on }) =>
 const Scene: React.FC<{ f: number }> = ({ f }) => {
   const b = Math.floor(f / BAR);
   const lf = f - b * BAR;
+  const pick = useL();
+  const offL = pick(-250, -650);
+  const slideIn = pick(700, 1100);
 
   // ---------- Bar 0: flash-forward crash, then rewind ----------
   if (b === 0) {
@@ -148,7 +158,7 @@ const Scene: React.FC<{ f: number }> = ({ f }) => {
   if (b === 1) {
     const t = prog(lf, 0, 40, easeOut);
     const sq = squash(f, 0.07);
-    const x = -250 + 690 * t;
+    const x = offL + (440 - offL) * t;
     return (
       <Camera zoom={1.03 + 0.03 * prog(lf, 0, BAR)}>
         <Background name="bg_village" zoom={1.12} x={-40 * prog(lf, 0, BAR)} />
@@ -176,9 +186,10 @@ const Scene: React.FC<{ f: number }> = ({ f }) => {
     const L = f - bar(3);
     const peek = pop(L, 30, 8, 200);
     const hopOut = prog(L, 75, 105, easeOut);
-    const bx = 700 + 120 * hopOut;
-    const by = 1170 + 420 * hopOut - Math.sin(hopOut * Math.PI) * 160;
-    const bh = 360 + 180 * hopOut;
+    const from = pick({ x: 700, y: 1170, h: 360 }, { x: 1150, y: 1560, h: 380 });
+    const bx = from.x + (820 - from.x) * hopOut;
+    const by = from.y + (1590 - from.y) * hopOut - Math.sin(hopOut * Math.PI) * 160;
+    const bh = from.h + (540 - from.h) * hopOut;
     const sq = squash(f, 0.06);
     const gx = 440 - 140 * prog(L, 0, 50, easeOut);
     return (
@@ -229,8 +240,8 @@ const Scene: React.FC<{ f: number }> = ({ f }) => {
       <Camera zoom={1.03 + 0.03 * prog(lf, 0, BAR)}>
         <Background name="bg_room" zoom={1.06} />
         <Sprite name="bunny_invite" x={820} y={1660 - 24 * hop(f, 7)} h={580} rot={Math.sin(f / 4) * 6} />
-        <Dust f={f} start={lastBeat(f)} x={-250 + 600 * t - 40} y={1680} seed={`r${lastBeat(f)}`} />
-        <Sprite name="golu_king" x={-250 + 600 * t} y={1680 - 34 * hop(f)} h={640} rot={sway(f, 7)} sx={sq.sx} sy={sq.sy} />
+        <Dust f={f} start={lastBeat(f)} x={offL + (350 - offL) * t - 40} y={1680} seed={`r${lastBeat(f)}`} />
+        <Sprite name="golu_king" x={offL + (350 - offL) * t} y={1680 - 34 * hop(f)} h={640} rot={sway(f, 7)} sx={sq.sx} sy={sq.sy} />
         <Sparkles f={f} start={bar(7)} x={820} y={1200} seed="welcome" count={8} radius={220} />
       </Camera>
     );
@@ -265,7 +276,7 @@ const Scene: React.FC<{ f: number }> = ({ f }) => {
         <Spotlight on={prog(lf, 16, 26)} />
         <Sprite name="golu_king" x={220} y={1680 - 20 * hop(f)} h={620} rot={sway(f, 5)} />
         <Sprite name="bunny_invite" x={900} y={1680 - 20 * hop(f, 7)} h={520} rot={Math.sin(f / 4) * 6} />
-        <Sprite name="chair" x={CHAIR.x + 700 * (1 - slide)} y={CHAIR.y} h={CHAIR.h} rot={wob} />
+        <Sprite name="chair" x={CHAIR.x + slideIn * (1 - slide)} y={CHAIR.y} h={CHAIR.h} rot={wob} />
         <Sparkles f={f} start={bar(9, 1)} x={CHAIR.x} y={CHAIR.y - 300} seed="chair" count={8} radius={220} />
       </Camera>
     );
@@ -331,7 +342,7 @@ const Scene: React.FC<{ f: number }> = ({ f }) => {
       <Background name="bg_room" zoom={1.06} />
       <Sprite name="bunny_invite" x={900} y={1680 - 70 * hop(f) * (lf > 20 && lf < 45 ? 1 : 0.3)} h={520} rot={Math.sin(f / 2) * 9} />
       {lf < 33 ? <Crash t={t} golu={!up} /> : null}
-      {newChair > 0 ? <Sprite name="chair" x={CHAIR.x + 700 * (1 - newChair)} y={CHAIR.y} h={CHAIR.h} /> : null}
+      {newChair > 0 ? <Sprite name="chair" x={CHAIR.x + slideIn * (1 - newChair)} y={CHAIR.y} h={CHAIR.h} /> : null}
       {up ? <Sprite name="golu_king" x={gx} y={gy} h={620} rot={-15 * Math.sin(hopT * Math.PI)} /> : null}
       {lf >= 22 && lf < 45 ? (
         <div style={{ position: "absolute", left: 640, top: 1000, transform: `scale(${pop(lf, 22, 6, 300)}) rotate(8deg)` }}>
@@ -344,19 +355,27 @@ const Scene: React.FC<{ f: number }> = ({ f }) => {
   );
 };
 
-export const HaathiRaja: React.FC = () => {
-  const f = useBeatClock();
+export const HaathiRaja: React.FC<{ wide?: boolean }> = ({ wide = false }) => {
+  const f = useBeatClock(song.bpm);
   return (
-    <AbsoluteFill style={{ background: "#ffd59e" }}>
-      <Scene f={f} />
-      <Grade />
-      <Rewind f={f} start={32} end={bar(1) - 4} />
-      <HookTitle f={f} start={-4} end={bar(1) - 2} text="आखिर तक देखो! 😂" sub="Wait for it…" y={170} size={100} />
-      <Captions song={song} f={f} y={230} />
-      {CUTS.map((c, i) => (
-        <BurstWipe key={c} f={f} at={c} variant={i + 1} />
-      ))}
-      <Audio src={staticFile("audio/haathi-raja.wav")} />
-    </AbsoluteFill>
+    <LayoutProvider value={wide ? WIDE : PORTRAIT}>
+      <AbsoluteFill style={{ background: "#ffd59e" }}>
+        <World>
+          <Scene f={f} />
+        </World>
+        <Grade />
+        <Rewind f={f} start={32} end={bar(1) - 4} />
+        {wide ? (
+          <HookTitle f={f} start={-4} end={bar(1) - 2} text="हाथी राजा कहाँ चले? 👑" sub="Haathi Raja Kahan Chale" y={40} size={100} />
+        ) : (
+          <HookTitle f={f} start={-4} end={bar(1) - 2} text="आखिर तक देखो! 😂" sub="Wait for it…" y={170} size={100} />
+        )}
+        <Captions song={song} timing={timing} f={f} y={wide ? 24 : 230} />
+        {CUTS.map((c, i) => (
+          <BurstWipe key={c} f={f} at={c} variant={i + 1} />
+        ))}
+        <Audio src={staticFile("audio/haathi-raja.wav")} />
+      </AbsoluteFill>
+    </LayoutProvider>
   );
 };

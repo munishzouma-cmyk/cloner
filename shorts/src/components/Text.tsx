@@ -1,7 +1,8 @@
 import React from "react";
 import { loadFont } from "@remotion/google-fonts/Baloo2";
 import { interpolate } from "remotion";
-import { Line, Song, lineAt, wordEnd, wordStart } from "../lib/song";
+import { Line, Song, Timing, lineAt, wordEnd, wordStart } from "../lib/song";
+import { useLayout } from "../lib/layout";
 import { BAR, pop } from "../lib/timing";
 
 const { fontFamily } = loadFont("normal", { weights: ["700", "800"], subsets: ["devanagari", "latin"] });
@@ -49,10 +50,11 @@ export const Outlined: React.FC<OutlinedProps> = ({ children, size, color = "#ff
 const HIGHLIGHTS = ["#FFE14D", "#7CF2FF", "#FF9BD2", "#A8FF7A"];
 
 /** Karaoke captions: Devanagari line + romanized line, sung word lights up and bounces. */
-export const Captions: React.FC<{ song: Song; f: number; y?: number }> = ({ song, f, y = 300 }) => {
+export const Captions: React.FC<{ song: Song; timing: Timing; f: number; y?: number }> = ({ song, timing, f, y = 300 }) => {
+  const { wide } = useLayout();
   const line: Line | undefined = lineAt(song, f);
   if (!line || line.kind === "count") return null;
-  const lf = f - Math.max(line.bar * BAR, wordStart(line, line.words[0]) - 6);
+  const lf = f - Math.max(line.bar * BAR, wordStart(timing, line, 0) - 6);
   if (lf < 0) return null;
   const enter = pop(lf, 0, 11, 220);
   const toEnd = (line.bar + 1) * BAR - f;
@@ -60,8 +62,8 @@ export const Captions: React.FC<{ song: Song; f: number; y?: number }> = ({ song
   const hi = HIGHLIGHTS[line.bar % HIGHLIGHTS.length];
   const devaLen = line.words.reduce((a, w) => a + w.t.replace(/[\u093E-\u094D\u0901-\u0903\u093C]/g, "").length + 1, 0);
   const romanLen = line.words.reduce((a, w) => a + w.r.length + 1, 0);
-  const devaSize = Math.min(100, Math.floor(1500 / Math.max(devaLen, 1)));
-  const romanSize = Math.min(58, Math.floor(1700 / Math.max(romanLen, 1)));
+  const devaSize = Math.min(wide ? 92 : 100, Math.floor((wide ? 2600 : 1500) / Math.max(devaLen, 1)));
+  const romanSize = Math.min(wide ? 52 : 58, Math.floor((wide ? 2900 : 1700) / Math.max(romanLen, 1)));
   return (
     <div
       style={{
@@ -72,15 +74,15 @@ export const Captions: React.FC<{ song: Song; f: number; y?: number }> = ({ song
         display: "flex",
         flexDirection: "column",
         alignItems: "center",
-        gap: 6,
+        gap: wide ? 0 : 6,
         transform: `scale(${0.6 + 0.4 * enter})`,
         opacity: Math.min(enter * 1.5, exit),
       }}
     >
       <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", columnGap: 22 }}>
         {line.words.map((w, i) => {
-          const s = wordStart(line, w);
-          const e = wordEnd(line, w);
+          const s = wordStart(timing, line, i);
+          const e = wordEnd(timing, line, i);
           const active = f >= s - 1 && f < e;
           const done = f >= e;
           const k = active ? pop(f, s - 1, 8, 260) : 0;
@@ -98,7 +100,7 @@ export const Captions: React.FC<{ song: Song; f: number; y?: number }> = ({ song
       </div>
       <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", columnGap: 14 }}>
         {line.words.map((w, i) => {
-          const active = f >= wordStart(line, w) - 1 && f < wordEnd(line, w);
+          const active = f >= wordStart(timing, line, i) - 1 && f < wordEnd(timing, line, i);
           return (
             <Outlined key={i} size={romanSize} color={active ? hi : "#FFFFFF"} stroke="#1d1150">
               {w.r}

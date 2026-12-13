@@ -1,6 +1,7 @@
 import React from "react";
 import { AbsoluteFill, Img, staticFile } from "remotion";
 import { HEIGHT, WIDTH } from "../lib/timing";
+import { useLayout, wideView } from "../lib/layout";
 
 export type BgName = "bg_jungle" | "bg_clearing" | "bg_village" | "bg_room";
 
@@ -11,21 +12,23 @@ export const Background: React.FC<{ name: BgName; zoom?: number; x?: number; y?:
   x = 0,
   y = 0,
   blur = 0,
-}) => (
-  <AbsoluteFill style={{ overflow: "hidden" }}>
-    <Img
-      src={staticFile(`img/${name}.jpg`)}
-      style={{
-        width: WIDTH,
-        height: HEIGHT,
-        objectFit: "cover",
-        transform: `translate(${x}px, ${y}px) scale(${zoom})`,
-        transformOrigin: "50% 60%",
-        filter: blur ? `blur(${blur}px) saturate(1.08)` : "saturate(1.08)",
-      }}
-    />
-  </AbsoluteFill>
-);
+}) => {
+  const l = useLayout();
+  const img = {
+    objectFit: "cover",
+    transform: `translate(${x}px, ${y}px) scale(${zoom})`,
+    transformOrigin: "50% 60%",
+    filter: blur ? `blur(${blur}px) saturate(1.08)` : "saturate(1.08)",
+  } as const;
+  if (l.wide) {
+    return <Img src={staticFile(`img/${name}_wide.jpg`)} style={{ ...img, position: "absolute", ...wideView(l) }} />;
+  }
+  return (
+    <AbsoluteFill style={{ overflow: "hidden" }}>
+      <Img src={staticFile(`img/${name}.jpg`)} style={{ ...img, width: WIDTH, height: HEIGHT }} />
+    </AbsoluteFill>
+  );
+};
 
 export type CameraProps = {
   /** Point in composition space that the camera zooms towards. */

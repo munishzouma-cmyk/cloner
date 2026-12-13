@@ -1,20 +1,22 @@
 import { Easing, interpolate, spring, useCurrentFrame } from "remotion";
 
 export const FPS = 30;
+/** Scene "world" size: every scene is authored in this portrait coordinate space. */
 export const WIDTH = 1080;
 export const HEIGHT = 1920;
-/** Must match "bpm" in src/songs/*.json. */
-export const BPM = 100;
+/** Landscape (long-form YouTube) output size. */
+export const WIDE_W = 1920;
+export const WIDE_H = 1080;
 /** Scene code is authored on a "beat clock" of 15 ticks per beat, independent of BPM and FPS. */
 export const BEAT = 15;
 export const BAR = BEAT * 4;
-const OUT_FRAMES_PER_BEAT = (FPS * 60) / BPM;
+const framesPerBeat = (bpm: number) => (FPS * 60) / bpm;
 
-/** Output frames needed for `bars` bars at the current tempo. */
-export const barsToFrames = (bars: number) => Math.round((bars * 4 * OUT_FRAMES_PER_BEAT));
+/** Output frames needed for `bars` bars at `bpm`. */
+export const barsToFrames = (bars: number, bpm: number) => Math.round(bars * 4 * framesPerBeat(bpm));
 
 /** Current position on the beat clock (fractional ticks). */
-export const useBeatClock = () => (useCurrentFrame() * BEAT) / OUT_FRAMES_PER_BEAT;
+export const useBeatClock = (bpm: number) => (useCurrentFrame() * BEAT) / framesPerBeat(bpm);
 
 export const beat = (b: number) => Math.round(b * BEAT);
 export const bar = (n: number, b = 0) => Math.round(n * BAR + b * BEAT);
