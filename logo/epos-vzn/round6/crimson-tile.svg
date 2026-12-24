@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="title">
+  <title id="title">EPOS VZN Heavy path — Crimson</title>
+  <rect width="512" height="512" fill="#9E1218"/>
+  <g transform="translate(88 88) scale(1.3125)">
+  <path fill="#FFFFFF" d="M100 36 H158 L226 128 L158 220 H100 L168 128 Z"/>
+  <rect x="26" y="36" width="116" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="26" y="108" width="156" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="26" y="180" width="116" height="40" rx="20" fill="#FFFFFF"/>
+  </g>
+</svg>
