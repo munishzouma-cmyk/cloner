@@ -50,3 +50,9 @@ Intersections:
 12. Search lens — dropped: category cliché.
 
 Built: 1 Epic E, 3 EV lock, 4 Ranked V.
+
+## Round 2
+
+The first letter concepts were rejected. The requested direction is the shared sample: a white geometric mark centred on the orange tile, with the shapes merged into one icon. Pathseekers uses a symbol plus wordmark, and a favicon of the symbol alone.
+
+Built: A merged path, B path badge, C merged EV. Lockups place the icon beside EPOS VZN, and between the two words.

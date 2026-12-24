@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 778 256" width="778" height="256" role="img" aria-labelledby="title">
+  <title id="title">EPOS VZN concept b, mark between the words</title>
+  <rect width="778" height="256" fill="#111111"/>
+  <path fill="#FFFFFF" transform="translate(24.00 88.00) scale(1.0500)" d="M0 0 H58 V14 H14 V33 H50 V47 H14 V66 H58 V80 H0 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" transform="translate(95.40 88.00) scale(1.0500)" d="M0 0 H34 C48 0 56 10 56 24 C56 38 48 48 34 48 H14 V80 H0 Z M14 14 V34 H32 C38 34 42 30 42 24 C42 18 38 14 32 14 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" transform="translate(164.70 88.00) scale(1.0500)" d="M36 0 C56 0 72 16 72 40 C72 64 56 80 36 80 C16 80 0 64 0 40 C0 16 16 0 36 0 Z M36 14 C26 14 16 24 16 40 C16 56 26 66 36 66 C46 66 56 56 56 40 C56 24 46 14 36 14 Z"/>
+  <path fill="#FFFFFF" transform="translate(250.80 88.00) scale(1.0500)" d="M50 16 C46 6 36 0 24 0 C10 0 0 8 0 20 C0 32 8 38 24 42 C36 45 42 48 42 56 C42 64 34 68 24 68 C14 68 8 62 6 54 L0 60 C4 74 14 80 26 80 C42 80 54 70 54 56 C54 42 44 36 28 32 C16 29 12 26 12 20 C12 12 18 10 26 10 C34 10 40 14 42 20 Z"/>
+  <g transform="translate(342.20 62) scale(0.257812)">
+    
+  <title id="title">EPOS VZN concept b tile</title>
+  <defs>
+    <linearGradient id="tile-b" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#F01F25"/>
+      <stop offset="0.45" stop-color="#EF7124"/>
+      <stop offset="1" stop-color="#F19B22"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#tile-b)"/>
+  <g transform="translate(96 96) scale(1.25)">
+
+  <title id="title">EPOS VZN concept B — Path badge</title>
+  <!-- Badge with a route cut through it. The opening on the right is the path leaving the mark. -->
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M128 22 A106 106 0 1 1 127.9 22 Z M78 68 H114 L128 148 L142 68 H178 L150 196 H106 Z"/>
+
+  </g>
+
+  </g>
+  <path fill="#FFFFFF" transform="translate(494.20 88.00) scale(1.0500)" d="M0 0 H20 L46 62 L72 0 H92 L56 80 H36 Z"/>
+  <path fill="#FFFFFF" transform="translate(601.30 88.00) scale(1.0500)" d="M0 0 H58 V14 H22 L58 66 V80 H0 V66 H36 L0 14 Z"/>
+  <path fill="#FFFFFF" transform="translate(672.70 88.00) scale(1.0500)" d="M0 0 H14 V52 L54 0 H68 V80 H54 V28 L14 80 H0 Z"/>
+</svg>

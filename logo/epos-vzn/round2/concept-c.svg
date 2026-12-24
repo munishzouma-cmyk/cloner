@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">EPOS VZN concept C — Merged EV</title>
+  <!-- Bold EV, centred, same icon weight as the sample mark. -->
+  <path fill="#111111" d="M22 40 H112 V74 H58 V112 H122 V146 H58 V182 H112 V216 H22 Z"/>
+  <path fill="#111111" d="M128 40 H166 L186 168 L206 40 H244 L202 216 H166 Z"/>
+</svg>
