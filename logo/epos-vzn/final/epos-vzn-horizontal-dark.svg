@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 909 256" role="img" aria-labelledby="title">
+  <title id="title">EPOS VZN horizontal, reversed</title>
+  <rect width="909" height="256" fill="#111111"/>
+  <g transform="translate(20 28) scale(0.390625)">
+  <defs>
+    <linearGradient id="ember-h-dark" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#F01F25"/>
+      <stop offset="0.45" stop-color="#EF7124"/>
+      <stop offset="1" stop-color="#F19B22"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#ember-h-dark)"/>
+  <g transform="translate(88 88) scale(1.3125)">
+  <path fill="#FFFFFF" d="M121.00 59.00 A16 16 0 0 1 132.60 36.00 L153.93 36.00 A16 16 0 0 1 166.80 42.49 L222.97 118.49 A16 16 0 0 1 222.97 137.51 L166.80 213.51 A16 16 0 0 1 153.93 220.00 L132.60 220.00 A16 16 0 0 1 121.00 197.00 L160.58 143.45 A26 26 0 0 0 160.58 112.55 Z"/>
+  <path fill="#FFFFFF" d="M50.00 36.00 H146.00 V76.00 H50.00 A20.00 20.00 0 0 1 30.00 56.00 A20.00 20.00 0 0 1 50.00 36.00 Z"/>
+  <path fill="#FFFFFF" d="M50.00 108.00 H186.00 V148.00 H50.00 A20.00 20.00 0 0 1 30.00 128.00 A20.00 20.00 0 0 1 50.00 108.00 Z"/>
+  <path fill="#FFFFFF" d="M50.00 180.00 H146.00 V220.00 H50.00 A20.00 20.00 0 0 1 30.00 200.00 A20.00 20.00 0 0 1 50.00 180.00 Z"/>
+  <path fill="#FFFFFF" d="M128.10 76.00 L133.65 76.00 L136.95 80.46 A11 11 0 0 1 128.10 76.00 Z"/>
+  <path fill="#FFFFFF" d="M135.49 108.00 L157.30 108.00 L144.34 90.46 A11 11 0 0 0 135.49 108.00 Z"/>
+  <path fill="#FFFFFF" d="M135.31 148.00 L157.12 148.00 L144.16 165.54 A11 11 0 0 1 135.31 148.00 Z"/>
+  <path fill="#FFFFFF" d="M127.93 180.00 L133.48 180.00 L136.77 175.54 A11 11 0 0 0 127.93 180.00 Z"/>
+  </g>
+  </g>
+  <path fill="#FFFFFF" transform="translate(244.00 78.00) scale(1.1500)" d="M0 0 H58 V14 H14 V33 H50 V47 H14 V66 H58 V80 H0 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" transform="translate(322.20 78.00) scale(1.1500)" d="M0 0 H34 C48 0 56 10 56 24 C56 38 48 48 34 48 H14 V80 H0 Z M14 14 V34 H32 C38 34 42 30 42 24 C42 18 38 14 32 14 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" transform="translate(398.10 78.00) scale(1.1500)" d="M36 0 C56 0 72 16 72 40 C72 64 56 80 36 80 C16 80 0 64 0 40 C0 16 16 0 36 0 Z M36 14 C26 14 16 24 16 40 C16 56 26 66 36 66 C46 66 56 56 56 40 C56 24 46 14 36 14 Z"/>
+  <path fill="#FFFFFF" transform="translate(492.40 78.00) scale(1.1500)" d="M50 16 C46 6 36 0 24 0 C10 0 0 8 0 20 C0 32 8 38 24 42 C36 45 42 48 42 56 C42 64 34 68 24 68 C14 68 8 62 6 54 L0 60 C4 74 14 80 26 80 C42 80 54 70 54 56 C54 42 44 36 28 32 C16 29 12 26 12 20 C12 12 18 10 26 10 C34 10 40 14 42 20 Z"/>
+  <path fill="#FFFFFF" transform="translate(595.90 78.00) scale(1.1500)" d="M0 0 H20 L46 62 L72 0 H92 L56 80 H36 Z"/>
+  <path fill="#FFFFFF" transform="translate(713.20 78.00) scale(1.1500)" d="M0 0 H58 V14 H22 L58 66 V80 H0 V66 H36 L0 14 Z"/>
+  <path fill="#FFFFFF" transform="translate(791.40 78.00) scale(1.1500)" d="M0 0 H14 V52 L54 0 H68 V80 H54 V28 L14 80 H0 Z"/>
+</svg>

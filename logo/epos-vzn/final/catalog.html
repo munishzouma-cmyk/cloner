@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>EPOS VZN brand catalog</title>
+  <style>
+    @page { size: A4; margin: 0; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: #fff; color: #161616; }
+    body { font-family: "Segoe UI", Arial, sans-serif; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .page { width: 210mm; min-height: 297mm; padding: 18mm 16mm 16mm; page-break-after: always; position: relative; overflow: hidden; }
+    .page:last-child { page-break-after: auto; }
+    .kicker { margin: 0 0 6px; color: #8a8178; font-size: 12px; letter-spacing: 0.04em; }
+    h1 { margin: 0 0 18px; font-size: 42px; font-weight: 600; letter-spacing: -0.03em; }
+    h2 { margin: 28px 0 14px; font-size: 28px; font-weight: 600; letter-spacing: -0.03em; }
+    h3 { margin: 0 0 4px; font-size: 16px; font-weight: 600; }
+    p { margin: 0; line-height: 1.45; }
+    .muted { color: #6f675f; font-size: 13px; }
+    .rule { height: 1px; background: #ece7e1; margin: 18px 0; }
+    .row { display: flex; gap: 18px; }
+    .grow { flex: 1; }
+    img.logo { display: block; width: 100%; height: auto; }
+    .tile { width: 168px; }
+    .swatches { display: flex; gap: 14px; }
+    .swatch { width: 78px; }
+    .chip { height: 78px; border-radius: 4px; }
+    .swatch span { display: block; margin-top: 8px; font-size: 11px; color: #444; }
+    .band { margin: 0 -16mm; padding: 28px 16mm; }
+    .band.paper { background: #f6f3ef; }
+    .band.ink { background: #161616; }
+    .band.ember { background: linear-gradient(135deg, #f01f25, #ef7124 48%, #f19b22); }
+    .center { display: flex; align-items: center; justify-content: center; }
+    .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .card-face { height: 168px; border-radius: 8px; padding: 18px; position: relative; box-shadow: 0 10px 24px rgba(20, 12, 8, 0.12); }
+    .card-face.front { background: #fff; border: 1px solid #eee; }
+    .card-face.back { background: linear-gradient(135deg, #f01f25, #ef7124 50%, #f19b22); color: #fff; }
+    .mini { width: 92px; }
+    .letter { background: #fff; border: 1px solid #ece7e1; min-height: 250px; padding: 22px; position: relative; }
+    .letter .bar { position: absolute; left: 0; right: 0; top: 0; height: 8px; background: linear-gradient(90deg, #f01f25, #ef7124, #f19b22); }
+    .hoarding { height: 210px; border-radius: 6px; background: #1b1b1b; color: #fff; padding: 28px; display: flex; align-items: center; justify-content: space-between; }
+    .sign { height: 150px; background: #f4f1ec; display: flex; align-items: center; justify-content: center; border: 10px solid #2a2a2a; }
+    .phone { width: 168px; height: 320px; margin: 0 auto; border-radius: 28px; background: #111; padding: 14px 10px; }
+    .phone .screen { height: 100%; border-radius: 20px; background: linear-gradient(180deg, #2a211c, #111); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; color: #fff; }
+    .social { border-radius: 16px; overflow: hidden; background: #fff; border: 1px solid #ece7e1; }
+    .social .cover { height: 92px; background: linear-gradient(135deg, #f01f25, #ef7124, #f19b22); }
+    .social .body { padding: 0 16px 16px; }
+    .avatar { width: 64px; height: 64px; margin-top: -28px; border-radius: 16px; border: 3px solid #fff; }
+    .site { border: 1px solid #ece7e1; border-radius: 10px; overflow: hidden; }
+    .site header { display: flex; align-items: center; justify-content: space-between; padding: 12px 16px; background: #fff; }
+    .site .hero { padding: 28px 18px 32px; background: #161616; color: #fff; }
+    .footer { position: absolute; left: 16mm; right: 16mm; bottom: 10mm; display: flex; justify-content: space-between; color: #9a9188; font-size: 11px; }
+    .construction { width: 100%; height: auto; }
+    .specimen { font-size: 54px; letter-spacing: -0.04em; line-height: 1; margin: 8px 0 10px; }
+    .secondary { font-size: 28px; letter-spacing: 0.18em; }
+  </style>
+</head>
+<body>
+  <section class="page">
+    <p class="kicker">Brand name</p>
+    <h1>EPOS VZN</h1>
+    <p class="kicker">Brand logo initials</p>
+    <h1>EV</h1>
+    <p class="muted">The mark is an E whose three arms run forward into a chevron. The short form is EV.</p>
+    <h2>Brand emblem</h2>
+    <div class="row" style="align-items:center; margin-top: 8px;">
+      <div>
+        <p class="muted">Made with a<br>construction grid</p>
+      </div>
+      <div class="grow center">
+        <img class="construction" src="construction.svg" alt="EPOS VZN construction grid">
+      </div>
+    </div>
+    <div class="footer"><span>EPOS VZN</span><span>01</span></div>
+  </section>
+
+  <section class="page">
+    <div class="grid2">
+      <div>
+        <img class="construction" src="construction.svg" alt="Formation of the EPOS VZN emblem">
+        <p class="muted" style="text-align:center; margin-top:8px;">Formation of the emblem</p>
+      </div>
+      <div class="center" style="flex-direction:column;">
+        <img class="tile" src="epos-vzn-tile.svg" alt="Final EPOS VZN emblem">
+        <p class="muted" style="margin-top:12px;">Final emblem</p>
+      </div>
+    </div>
+    <h2>Brand logo customized font</h2>
+    <div class="row">
+      <div class="grow">
+        <h3>Primary font</h3>
+        <p class="muted">Custom EPOS VZN wordmark</p>
+        <img class="logo" style="margin-top:16px;" src="epos-vzn-wordmark.svg" alt="Custom EPOS VZN wordmark">
+        <p class="muted" style="margin-top:10px;">Drawn as outlines. The O is a true ring, and the V is cut wide so it holds beside the mark.</p>
+      </div>
+      <div style="width:1px; background:#e6e0d8;"></div>
+      <div class="grow">
+        <h3>Secondary font</h3>
+        <p class="muted">Segoe UI</p>
+        <p class="specimen">EPOS</p>
+        <p class="secondary">GROWTH</p>
+        <p class="muted" style="margin-top:16px;">Use Segoe UI for proposals, captions, and body text. Keep the custom wordmark for the name itself.</p>
+      </div>
+    </div>
+    <div class="footer"><span>EPOS VZN</span><span>02</span></div>
+  </section>
+
+  <section class="page">
+    <h2 style="margin-top:0;">Brand colors</h2>
+    <div class="swatches">
+      <div class="swatch"><div class="chip" style="background:#F01F25;"></div><span>#F01F25<br>Ember red</span></div>
+      <div class="swatch"><div class="chip" style="background:#EF7124;"></div><span>#EF7124<br>Ember orange</span></div>
+      <div class="swatch"><div class="chip" style="background:#F19B22;"></div><span>#F19B22<br>Ember gold</span></div>
+      <div class="swatch"><div class="chip" style="background:#111111;"></div><span>#111111<br>Ink</span></div>
+      <div class="swatch"><div class="chip" style="background:#F6F3EF; border:1px solid #ece7e1;"></div><span>#F6F3EF<br>Paper</span></div>
+    </div>
+    <p class="muted" style="margin-top:14px;">The tile runs from #F01F25 at the lower left to #F19B22 at the upper right, with #EF7124 at the midpoint. One-colour work uses Ink, white, or Ember orange.</p>
+    <h2>Final output</h2>
+    <div class="band paper center" style="height:150px;">
+      <img src="epos-vzn-horizontal-light.svg" alt="EPOS VZN on paper" style="width:78%;">
+    </div>
+    <div class="band ink center" style="height:150px;">
+      <img src="epos-vzn-horizontal-dark.svg" alt="EPOS VZN reversed" style="width:78%;">
+    </div>
+    <div class="band ember center" style="height:150px; gap:18px;">
+      <img src="epos-vzn-tile.svg" alt="" style="width:72px;">
+      <img src="epos-vzn-wordmark-white-clear.svg" alt="EPOS VZN on Ember" style="width:280px;">
+    </div>
+    <div class="footer"><span>EPOS VZN</span><span>03</span></div>
+  </section>
+
+  <section class="page">
+    <h2 style="margin-top:0;">Lockups</h2>
+    <div class="grid2">
+      <div>
+        <img class="logo" src="epos-vzn-horizontal-light.svg" alt="Horizontal lockup">
+        <p class="muted">Horizontal</p>
+      </div>
+      <div>
+        <img class="logo" src="epos-vzn-stacked-light.svg" alt="Stacked lockup">
+        <p class="muted">Stacked</p>
+      </div>
+      <div>
+        <img class="logo" src="epos-vzn-between-light.svg" alt="Mark between the words">
+        <p class="muted">Between the words</p>
+      </div>
+      <div class="center" style="background:#161616; min-height:140px;">
+        <img src="epos-vzn-symbol-white.svg" alt="White symbol" style="width:92px;">
+      </div>
+    </div>
+    <h2>One colour</h2>
+    <div class="row">
+      <div class="grow center" style="background:#f6f3ef; height:120px;"><img src="exports/epos-vzn-black.svg" alt="Black symbol" style="width:78px;"></div>
+      <div class="grow center" style="background:#111; height:120px;"><img src="exports/epos-vzn-white.svg" alt="White symbol" style="width:78px;"></div>
+      <div class="grow center" style="background:#f6f3ef; height:120px;"><img src="exports/epos-vzn-mono-ef7124.svg" alt="Orange symbol" style="width:78px;"></div>
+    </div>
+    <div class="footer"><span>EPOS VZN</span><span>04</span></div>
+  </section>
+
+  <section class="page">
+    <p class="kicker">Holding</p>
+    <h1>How the mark is carried</h1>
+    <p class="muted">Sample applications for review. Contact lines are presentation samples.</p>
+    <h2>Business card</h2>
+    <div class="grid2">
+      <div class="card-face front">
+        <img class="mini" src="epos-vzn-horizontal-light.svg" alt="">
+        <p class="muted" style="position:absolute; left:18px; bottom:16px;">Search visibility<br>Sample card</p>
+      </div>
+      <div class="card-face back">
+        <img src="epos-vzn-tile.svg" alt="" style="width:54px;">
+        <p style="position:absolute; right:18px; bottom:16px; text-align:right; font-size:12px;">EPOS VZN<br>SEO · Local · AI search</p>
+      </div>
+    </div>
+    <h2>Letterhead</h2>
+    <div class="letter">
+      <div class="bar"></div>
+      <img src="epos-vzn-horizontal-light.svg" alt="" style="width:210px; margin-top:8px;">
+      <p class="muted" style="margin-top:28px;">EPOS VZN helps a business get found in search, local results, and AI answers.</p>
+      <p class="muted" style="margin-top:12px;">This sheet is a holding sample for the identity, not a live letter.</p>
+      <img src="epos-vzn-symbol.svg" alt="" style="width:36px; position:absolute; right:22px; bottom:18px; opacity:.35;">
+    </div>
+    <div class="footer"><span>EPOS VZN</span><span>05</span></div>
+  </section>
+
+  <section class="page">
+    <p class="kicker">Holding</p>
+    <h2 style="margin-top:0;">Outdoor and signage</h2>
+    <div class="hoarding">
+      <div>
+        <p style="font-size:28px; letter-spacing:-0.03em;">Found first.</p>
+        <p style="margin-top:8px; color:#f3d2b8;">SEO, local search, and AI search.</p>
+      </div>
+      <img src="epos-vzn-horizontal-dark-clear.svg" alt="Billboard lockup" style="width:280px;">
+    </div>
+    <p class="muted" style="margin:8px 0 18px;">Hoarding</p>
+    <div class="grid2">
+      <div>
+        <div class="sign">
+          <img src="epos-vzn-horizontal-light-clear.svg" alt="Fascia sign" style="width:78%;">
+        </div>
+        <p class="muted" style="margin-top:8px;">Fascia sign</p>
+      </div>
+      <div>
+        <div class="sign" style="background:#161616;">
+          <img src="epos-vzn-tile.svg" alt="Blade sign" style="width:78px;">
+        </div>
+        <p class="muted" style="margin-top:8px;">Blade sign</p>
+      </div>
+    </div>
+    <h2>Stationery pair</h2>
+    <div class="row">
+      <div class="grow letter" style="min-height:150px;">
+        <div class="bar"></div>
+        <img src="epos-vzn-wordmark.svg" alt="" style="width:150px; margin-top:10px;">
+        <p class="muted" style="margin-top:18px;">Envelope face</p>
+      </div>
+      <div style="width:120px; background:linear-gradient(160deg,#f01f25,#ef7124,#f19b22); border-radius:6px; display:flex; align-items:center; justify-content:center;">
+        <img src="epos-vzn-symbol-white.svg" alt="" style="width:64px;">
+      </div>
+    </div>
+    <div class="footer"><span>EPOS VZN</span><span>06</span></div>
+  </section>
+
+  <section class="page">
+    <p class="kicker">Holding</p>
+    <h2 style="margin-top:0;">Digital</h2>
+    <div class="grid2">
+      <div class="phone">
+        <div class="screen">
+          <img src="epos-vzn-tile.svg" alt="App icon" style="width:72px;">
+          <span>EPOS VZN</span>
+        </div>
+      </div>
+      <div class="social">
+        <div class="cover"></div>
+        <div class="body">
+          <img class="avatar" src="epos-vzn-tile.svg" alt="">
+          <h3 style="margin-top:10px;">EPOS VZN</h3>
+          <p class="muted">SEO and digital growth. Search, local, and AI visibility.</p>
+        </div>
+      </div>
+    </div>
+    <h2>Website header</h2>
+    <div class="site">
+      <header>
+        <img src="epos-vzn-horizontal-light.svg" alt="Website header" style="width:210px;">
+        <span class="muted">Work &nbsp; Services &nbsp; Contact</span>
+      </header>
+      <div class="hero">
+        <p style="font-size:26px; letter-spacing:-0.03em;">Make the brand easy to find.</p>
+        <p style="margin-top:8px; color:#f0c7a4;">A holding sample of the header lockup on the site.</p>
+      </div>
+    </div>
+    <div class="footer"><span>EPOS VZN</span><span>07</span></div>
+  </section>
+</body>
+</html>

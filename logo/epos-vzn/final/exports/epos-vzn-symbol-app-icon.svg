@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256"><title>EPOS VZN</title><rect width="256" height="256" rx="57.6" fill="#E23C14"/><g transform="translate(24.41 24.45) scale(0.809)" fill="#ffffff">
+  <title id="title">EPOS VZN symbol</title>
+  <path fill="#ffffff" d="M121.00 59.00 A16 16 0 0 1 132.60 36.00 L153.93 36.00 A16 16 0 0 1 166.80 42.49 L222.97 118.49 A16 16 0 0 1 222.97 137.51 L166.80 213.51 A16 16 0 0 1 153.93 220.00 L132.60 220.00 A16 16 0 0 1 121.00 197.00 L160.58 143.45 A26 26 0 0 0 160.58 112.55 Z"/>
+  <rect x="30" y="36" width="116" height="40" rx="20" fill="#ffffff"/>
+  <rect x="30" y="108" width="156" height="40" rx="20" fill="#ffffff"/>
+  <rect x="30" y="180" width="116" height="40" rx="20" fill="#ffffff"/>
+</g></svg>
