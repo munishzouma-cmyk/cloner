@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">EPOS VZN M4 — Hex path</title>
+  <!-- A hex frame with one centred bar. Flip it and the mark stays the same. -->
+  <path fill="#111111" fill-rule="evenodd" d="M128 28 L220 84 V172 L128 228 L36 172 V84 Z M128 68 L184 100 V156 L128 188 L72 156 V100 Z"/>
+  <rect x="72" y="110" width="112" height="36" rx="18" fill="#111111"/>
+</svg>

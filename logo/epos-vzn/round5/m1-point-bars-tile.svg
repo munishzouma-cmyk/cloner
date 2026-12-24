@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="title">
+  <title id="title">m1-point-bars tile</title>
+  <defs>
+    <linearGradient id="tile" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#F01F25"/>
+      <stop offset="0.45" stop-color="#EF7124"/>
+      <stop offset="1" stop-color="#F19B22"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#tile)"/>
+  <g transform="translate(88 88) scale(1.3125)">
+
+  <title id="title">EPOS VZN M1 — Point bars</title>
+  <!-- Three bars, pointed at both ends. The middle bar reaches farther, and both sides match. -->
+  <path fill="#FFFFFF" d="M56 40 H200 L224 58 L200 76 H56 L32 58 Z"/>
+  <path fill="#FFFFFF" d="M48 110 H208 L236 128 L208 146 H48 L20 128 Z"/>
+  <path fill="#FFFFFF" d="M56 180 H200 L224 198 L200 216 H56 L32 198 Z"/>
+
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="title">
+  <title id="title">m4-hex-path tile</title>
+  <defs>
+    <linearGradient id="tile" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#F01F25"/>
+      <stop offset="0.45" stop-color="#EF7124"/>
+      <stop offset="1" stop-color="#F19B22"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#tile)"/>
+  <g transform="translate(88 88) scale(1.3125)">
+
+  <title id="title">EPOS VZN M4 — Hex path</title>
+  <!-- A hex frame with one centred bar. Flip it and the mark stays the same. -->
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M128 28 L220 84 V172 L128 228 L36 172 V84 Z M128 68 L184 100 V156 L128 188 L72 156 V100 Z"/>
+  <rect x="72" y="110" width="112" height="36" rx="18" fill="#FFFFFF"/>
+
+  </g>
+</svg>

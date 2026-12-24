@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">EPOS VZN M1 — Point bars</title>
+  <!-- Three bars, pointed at both ends. The middle bar reaches farther, and both sides match. -->
+  <path fill="#111111" d="M56 40 H200 L224 58 L200 76 H56 L32 58 Z"/>
+  <path fill="#111111" d="M48 110 H208 L236 128 L208 146 H48 L20 128 Z"/>
+  <path fill="#111111" d="M56 180 H200 L224 198 L200 216 H56 L32 198 Z"/>
+</svg>
