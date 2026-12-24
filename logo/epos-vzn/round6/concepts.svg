@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="1786" viewBox="0 0 1600 1786"><rect width="1600" height="1786" fill="#f7f7f4"/><text x="60" y="78" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" fill="#161616">EPOS VZN — Heavy path colour</text><text x="60" y="116" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#6b6b6b">Same merged bars and chevron. Pick a colour, or name a mix.</text><rect x="60" y="150" width="474.667" height="774" rx="18" fill="#fff" stroke="#161616" stroke-width="2"/><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="90" y="190" width="414.667" height="300" preserveAspectRatio="xMidYMid meet">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="1786" viewBox="0 0 1600 1786"><rect width="1600" height="1786" fill="#f7f7f4"/><text x="60" y="78" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" fill="#161616">EPOS VZN — Heavy path, rounded</text><text x="60" y="116" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#6b6b6b">Same merged bars and chevron, with the sharp edges rounded.</text><rect x="60" y="150" width="474.667" height="774" rx="18" fill="#fff" stroke="#161616" stroke-width="2"/><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="90" y="190" width="414.667" height="300" preserveAspectRatio="xMidYMid meet">
   <title id="c0-title">EPOS VZN Heavy path — Ember</title>
   <defs>
     <linearGradient id="c0-tile" x1="0" y1="1" x2="1" y2="0">
@@ -7,12 +7,12 @@
       <stop offset="1" stop-color="#F19B22"/>
     </linearGradient>
   </defs>
-  <rect width="512" height="512" fill="url(#c0-tile)"/>
+  <rect width="512" height="512" rx="96" fill="url(#c0-tile)"/>
   <g transform="translate(88 88) scale(1.3125)">
-  <path fill="#FFFFFF" d="M100 36 H158 L226 128 L158 220 H100 L168 128 Z"/>
-  <rect x="26" y="36" width="116" height="40" rx="20" fill="#FFFFFF"/>
-  <rect x="26" y="108" width="156" height="40" rx="20" fill="#FFFFFF"/>
-  <rect x="26" y="180" width="116" height="40" rx="20" fill="#FFFFFF"/>
+  <path fill="#FFFFFF" d="M120.94 58.92 A16 16 0 0 1 132.50 36.00 L153.93 36.00 A16 16 0 0 1 166.80 42.49 L222.97 118.49 A16 16 0 0 1 222.97 137.51 L166.80 213.51 A16 16 0 0 1 153.93 220.00 L132.50 220.00 A16 16 0 0 1 120.94 197.08 L164.97 137.51 A16 16 0 0 0 164.97 118.49 Z"/>
+  <rect x="30" y="36" width="116" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="30" y="108" width="156" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="30" y="180" width="116" height="40" rx="20" fill="#FFFFFF"/>
   </g>
 </svg>
 </g><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 778 256" x="90" y="514" width="414.667" height="120" preserveAspectRatio="xMidYMid meet">
@@ -32,12 +32,12 @@
       <stop offset="1" stop-color="#F19B22"/>
     </linearGradient>
   </defs>
-  <rect width="512" height="512" fill="url(#l0-tile-ember)"/>
+  <rect width="512" height="512" rx="96" fill="url(#l0-tile-ember)"/>
   <g transform="translate(88 88) scale(1.3125)">
-  <path fill="#FFFFFF" d="M100 36 H158 L226 128 L158 220 H100 L168 128 Z"/>
-  <rect x="26" y="36" width="116" height="40" rx="20" fill="#FFFFFF"/>
-  <rect x="26" y="108" width="156" height="40" rx="20" fill="#FFFFFF"/>
-  <rect x="26" y="180" width="116" height="40" rx="20" fill="#FFFFFF"/>
+  <path fill="#FFFFFF" d="M120.94 58.92 A16 16 0 0 1 132.50 36.00 L153.93 36.00 A16 16 0 0 1 166.80 42.49 L222.97 118.49 A16 16 0 0 1 222.97 137.51 L166.80 213.51 A16 16 0 0 1 153.93 220.00 L132.50 220.00 A16 16 0 0 1 120.94 197.08 L164.97 137.51 A16 16 0 0 0 164.97 118.49 Z"/>
+  <rect x="30" y="36" width="116" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="30" y="108" width="156" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="30" y="180" width="116" height="40" rx="20" fill="#FFFFFF"/>
   </g>
 
   </g>
@@ -54,12 +54,12 @@
       <stop offset="1" stop-color="#F19B22"/>
     </linearGradient>
   </defs>
-  <rect width="512" height="512" fill="url(#s064-tile)"/>
+  <rect width="512" height="512" rx="96" fill="url(#s064-tile)"/>
   <g transform="translate(88 88) scale(1.3125)">
-  <path fill="#FFFFFF" d="M100 36 H158 L226 128 L158 220 H100 L168 128 Z"/>
-  <rect x="26" y="36" width="116" height="40" rx="20" fill="#FFFFFF"/>
-  <rect x="26" y="108" width="156" height="40" rx="20" fill="#FFFFFF"/>
-  <rect x="26" y="180" width="116" height="40" rx="20" fill="#FFFFFF"/>
+  <path fill="#FFFFFF" d="M120.94 58.92 A16 16 0 0 1 132.50 36.00 L153.93 36.00 A16 16 0 0 1 166.80 42.49 L222.97 118.49 A16 16 0 0 1 222.97 137.51 L166.80 213.51 A16 16 0 0 1 153.93 220.00 L132.50 220.00 A16 16 0 0 1 120.94 197.08 L164.97 137.51 A16 16 0 0 0 164.97 118.49 Z"/>
+  <rect x="30" y="36" width="116" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="30" y="108" width="156" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="30" y="180" width="116" height="40" rx="20" fill="#FFFFFF"/>
   </g>
 </svg>
 </g><text x="122" y="744" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">64px</text><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="180" y="692" width="32" height="32" preserveAspectRatio="xMidYMid meet">
@@ -71,12 +71,12 @@
       <stop offset="1" stop-color="#F19B22"/>
     </linearGradient>
   </defs>
-  <rect width="512" height="512" fill="url(#s032-tile)"/>
+  <rect width="512" height="512" rx="96" fill="url(#s032-tile)"/>
   <g transform="translate(88 88) scale(1.3125)">
-  <path fill="#FFFFFF" d="M100 36 H158 L226 128 L158 220 H100 L168 128 Z"/>
-  <rect x="26" y="36" width="116" height="40" rx="20" fill="#FFFFFF"/>
-  <rect x="26" y="108" width="156" height="40" rx="20" fill="#FFFFFF"/>
-  <rect x="26" y="180" width="116" height="40" rx="20" fill="#FFFFFF"/>
+  <path fill="#FFFFFF" d="M120.94 58.92 A16 16 0 0 1 132.50 36.00 L153.93 36.00 A16 16 0 0 1 166.80 42.49 L222.97 118.49 A16 16 0 0 1 222.97 137.51 L166.80 213.51 A16 16 0 0 1 153.93 220.00 L132.50 220.00 A16 16 0 0 1 120.94 197.08 L164.97 137.51 A16 16 0 0 0 164.97 118.49 Z"/>
+  <rect x="30" y="36" width="116" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="30" y="108" width="156" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="30" y="180" width="116" height="40" rx="20" fill="#FFFFFF"/>
   </g>
 </svg>
 </g><text x="196" y="744" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">32px</text><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="238" y="708" width="16" height="16" preserveAspectRatio="xMidYMid meet">
@@ -88,22 +88,22 @@
       <stop offset="1" stop-color="#F19B22"/>
     </linearGradient>
   </defs>
-  <rect width="512" height="512" fill="url(#s016-tile)"/>
+  <rect width="512" height="512" rx="96" fill="url(#s016-tile)"/>
   <g transform="translate(88 88) scale(1.3125)">
-  <path fill="#FFFFFF" d="M100 36 H158 L226 128 L158 220 H100 L168 128 Z"/>
-  <rect x="26" y="36" width="116" height="40" rx="20" fill="#FFFFFF"/>
-  <rect x="26" y="108" width="156" height="40" rx="20" fill="#FFFFFF"/>
-  <rect x="26" y="180" width="116" height="40" rx="20" fill="#FFFFFF"/>
+  <path fill="#FFFFFF" d="M120.94 58.92 A16 16 0 0 1 132.50 36.00 L153.93 36.00 A16 16 0 0 1 166.80 42.49 L222.97 118.49 A16 16 0 0 1 222.97 137.51 L166.80 213.51 A16 16 0 0 1 153.93 220.00 L132.50 220.00 A16 16 0 0 1 120.94 197.08 L164.97 137.51 A16 16 0 0 0 164.97 118.49 Z"/>
+  <rect x="30" y="36" width="116" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="30" y="108" width="156" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="30" y="180" width="116" height="40" rx="20" fill="#FFFFFF"/>
   </g>
 </svg>
-</g><text x="246" y="744" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">16px</text><text x="90.0" y="780" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#161616">A · Ember</text><text x="90.0" y="808" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#161616" letter-spacing="1.5">RECOMMENDED</text><text x="90.0" y="842" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#555">Red into orange into amber. Same gradient</text><text x="90.0" y="868" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#555">as the sample.</text><rect x="562.667" y="150" width="474.667" height="774" rx="18" fill="#fff" stroke="#e4e4e0" stroke-width="1"/><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="592.667" y="190" width="414.667" height="300" preserveAspectRatio="xMidYMid meet">
+</g><text x="246" y="744" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">16px</text><text x="90.0" y="780" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#161616">A · Ember</text><text x="90.0" y="808" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#161616" letter-spacing="1.5">RECOMMENDED</text><text x="90.0" y="842" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#555">Red into orange into amber. Rounded tip,</text><text x="90.0" y="868" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#555">corners, and tile.</text><rect x="562.667" y="150" width="474.667" height="774" rx="18" fill="#fff" stroke="#e4e4e0" stroke-width="1"/><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="592.667" y="190" width="414.667" height="300" preserveAspectRatio="xMidYMid meet">
   <title id="c1-title">EPOS VZN Heavy path — Signal</title>
-  <rect width="512" height="512" fill="#E23C14"/>
+  <rect width="512" height="512" rx="96" fill="#E23C14"/>
   <g transform="translate(88 88) scale(1.3125)">
-  <path fill="#FFFFFF" d="M100 36 H158 L226 128 L158 220 H100 L168 128 Z"/>
-  <rect x="26" y="36" width="116" height="40" rx="20" fill="#FFFFFF"/>
-  <rect x="26" y="108" width="156" height="40" rx="20" fill="#FFFFFF"/>
-  <rect x="26" y="180" width="116" height="40" rx="20" fill="#FFFFFF"/>
+  <path fill="#FFFFFF" d="M120.94 58.92 A16 16 0 0 1 132.50 36.00 L153.93 36.00 A16 16 0 0 1 166.80 42.49 L222.97 118.49 A16 16 0 0 1 222.97 137.51 L166.80 213.51 A16 16 0 0 1 153.93 220.00 L132.50 220.00 A16 16 0 0 1 120.94 197.08 L164.97 137.51 A16 16 0 0 0 164.97 118.49 Z"/>
+  <rect x="30" y="36" width="116" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="30" y="108" width="156" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="30" y="180" width="116" height="40" rx="20" fill="#FFFFFF"/>
   </g>
 </svg>
 </g><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 778 256" x="592.667" y="514" width="414.667" height="120" preserveAspectRatio="xMidYMid meet">
@@ -116,12 +116,12 @@
   <g transform="translate(342.20 62) scale(0.257812)">
 
   <title id="l1-title">EPOS VZN Heavy path — Signal</title>
-  <rect width="512" height="512" fill="#E23C14"/>
+  <rect width="512" height="512" rx="96" fill="#E23C14"/>
   <g transform="translate(88 88) scale(1.3125)">
-  <path fill="#FFFFFF" d="M100 36 H158 L226 128 L158 220 H100 L168 128 Z"/>
-  <rect x="26" y="36" width="116" height="40" rx="20" fill="#FFFFFF"/>
-  <rect x="26" y="108" width="156" height="40" rx="20" fill="#FFFFFF"/>
-  <rect x="26" y="180" width="116" height="40" rx="20" fill="#FFFFFF"/>
+  <path fill="#FFFFFF" d="M120.94 58.92 A16 16 0 0 1 132.50 36.00 L153.93 36.00 A16 16 0 0 1 166.80 42.49 L222.97 118.49 A16 16 0 0 1 222.97 137.51 L166.80 213.51 A16 16 0 0 1 153.93 220.00 L132.50 220.00 A16 16 0 0 1 120.94 197.08 L164.97 137.51 A16 16 0 0 0 164.97 118.49 Z"/>
+  <rect x="30" y="36" width="116" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="30" y="108" width="156" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="30" y="180" width="116" height="40" rx="20" fill="#FFFFFF"/>
   </g>
 
   </g>
@@ -131,42 +131,42 @@
 </svg>
 </g><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="592.667" y="660" width="64" height="64" preserveAspectRatio="xMidYMid meet">
   <title id="s164-title">EPOS VZN Heavy path — Signal</title>
-  <rect width="512" height="512" fill="#E23C14"/>
+  <rect width="512" height="512" rx="96" fill="#E23C14"/>
   <g transform="translate(88 88) scale(1.3125)">
-  <path fill="#FFFFFF" d="M100 36 H158 L226 128 L158 220 H100 L168 128 Z"/>
-  <rect x="26" y="36" width="116" height="40" rx="20" fill="#FFFFFF"/>
-  <rect x="26" y="108" width="156" height="40" rx="20" fill="#FFFFFF"/>
-  <rect x="26" y="180" width="116" height="40" rx="20" fill="#FFFFFF"/>
+  <path fill="#FFFFFF" d="M120.94 58.92 A16 16 0 0 1 132.50 36.00 L153.93 36.00 A16 16 0 0 1 166.80 42.49 L222.97 118.49 A16 16 0 0 1 222.97 137.51 L166.80 213.51 A16 16 0 0 1 153.93 220.00 L132.50 220.00 A16 16 0 0 1 120.94 197.08 L164.97 137.51 A16 16 0 0 0 164.97 118.49 Z"/>
+  <rect x="30" y="36" width="116" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="30" y="108" width="156" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="30" y="180" width="116" height="40" rx="20" fill="#FFFFFF"/>
   </g>
 </svg>
 </g><text x="624.667" y="744" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">64px</text><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="682.667" y="692" width="32" height="32" preserveAspectRatio="xMidYMid meet">
   <title id="s132-title">EPOS VZN Heavy path — Signal</title>
-  <rect width="512" height="512" fill="#E23C14"/>
+  <rect width="512" height="512" rx="96" fill="#E23C14"/>
   <g transform="translate(88 88) scale(1.3125)">
-  <path fill="#FFFFFF" d="M100 36 H158 L226 128 L158 220 H100 L168 128 Z"/>
-  <rect x="26" y="36" width="116" height="40" rx="20" fill="#FFFFFF"/>
-  <rect x="26" y="108" width="156" height="40" rx="20" fill="#FFFFFF"/>
-  <rect x="26" y="180" width="116" height="40" rx="20" fill="#FFFFFF"/>
+  <path fill="#FFFFFF" d="M120.94 58.92 A16 16 0 0 1 132.50 36.00 L153.93 36.00 A16 16 0 0 1 166.80 42.49 L222.97 118.49 A16 16 0 0 1 222.97 137.51 L166.80 213.51 A16 16 0 0 1 153.93 220.00 L132.50 220.00 A16 16 0 0 1 120.94 197.08 L164.97 137.51 A16 16 0 0 0 164.97 118.49 Z"/>
+  <rect x="30" y="36" width="116" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="30" y="108" width="156" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="30" y="180" width="116" height="40" rx="20" fill="#FFFFFF"/>
   </g>
 </svg>
 </g><text x="698.667" y="744" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">32px</text><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="740.667" y="708" width="16" height="16" preserveAspectRatio="xMidYMid meet">
   <title id="s116-title">EPOS VZN Heavy path — Signal</title>
-  <rect width="512" height="512" fill="#E23C14"/>
+  <rect width="512" height="512" rx="96" fill="#E23C14"/>
   <g transform="translate(88 88) scale(1.3125)">
-  <path fill="#FFFFFF" d="M100 36 H158 L226 128 L158 220 H100 L168 128 Z"/>
-  <rect x="26" y="36" width="116" height="40" rx="20" fill="#FFFFFF"/>
-  <rect x="26" y="108" width="156" height="40" rx="20" fill="#FFFFFF"/>
-  <rect x="26" y="180" width="116" height="40" rx="20" fill="#FFFFFF"/>
+  <path fill="#FFFFFF" d="M120.94 58.92 A16 16 0 0 1 132.50 36.00 L153.93 36.00 A16 16 0 0 1 166.80 42.49 L222.97 118.49 A16 16 0 0 1 222.97 137.51 L166.80 213.51 A16 16 0 0 1 153.93 220.00 L132.50 220.00 A16 16 0 0 1 120.94 197.08 L164.97 137.51 A16 16 0 0 0 164.97 118.49 Z"/>
+  <rect x="30" y="36" width="116" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="30" y="108" width="156" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="30" y="180" width="116" height="40" rx="20" fill="#FFFFFF"/>
   </g>
 </svg>
 </g><text x="748.667" y="744" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">16px</text><text x="592.6666666666667" y="780" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#161616">B · Signal</text><text x="592.6666666666667" y="814" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#555">One flat orange-red. Prints as a single</text><text x="592.6666666666667" y="840" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#555">colour.</text><rect x="1065.33" y="150" width="474.667" height="774" rx="18" fill="#fff" stroke="#e4e4e0" stroke-width="1"/><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="1095.33" y="190" width="414.667" height="300" preserveAspectRatio="xMidYMid meet">
   <title id="c2-title">EPOS VZN Heavy path — Crimson</title>
-  <rect width="512" height="512" fill="#9E1218"/>
+  <rect width="512" height="512" rx="96" fill="#9E1218"/>
   <g transform="translate(88 88) scale(1.3125)">
-  <path fill="#FFFFFF" d="M100 36 H158 L226 128 L158 220 H100 L168 128 Z"/>
-  <rect x="26" y="36" width="116" height="40" rx="20" fill="#FFFFFF"/>
-  <rect x="26" y="108" width="156" height="40" rx="20" fill="#FFFFFF"/>
-  <rect x="26" y="180" width="116" height="40" rx="20" fill="#FFFFFF"/>
+  <path fill="#FFFFFF" d="M120.94 58.92 A16 16 0 0 1 132.50 36.00 L153.93 36.00 A16 16 0 0 1 166.80 42.49 L222.97 118.49 A16 16 0 0 1 222.97 137.51 L166.80 213.51 A16 16 0 0 1 153.93 220.00 L132.50 220.00 A16 16 0 0 1 120.94 197.08 L164.97 137.51 A16 16 0 0 0 164.97 118.49 Z"/>
+  <rect x="30" y="36" width="116" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="30" y="108" width="156" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="30" y="180" width="116" height="40" rx="20" fill="#FFFFFF"/>
   </g>
 </svg>
 </g><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 778 256" x="1095.33" y="514" width="414.667" height="120" preserveAspectRatio="xMidYMid meet">
@@ -179,12 +179,12 @@
   <g transform="translate(342.20 62) scale(0.257812)">
 
   <title id="l2-title">EPOS VZN Heavy path — Crimson</title>
-  <rect width="512" height="512" fill="#9E1218"/>
+  <rect width="512" height="512" rx="96" fill="#9E1218"/>
   <g transform="translate(88 88) scale(1.3125)">
-  <path fill="#FFFFFF" d="M100 36 H158 L226 128 L158 220 H100 L168 128 Z"/>
-  <rect x="26" y="36" width="116" height="40" rx="20" fill="#FFFFFF"/>
-  <rect x="26" y="108" width="156" height="40" rx="20" fill="#FFFFFF"/>
-  <rect x="26" y="180" width="116" height="40" rx="20" fill="#FFFFFF"/>
+  <path fill="#FFFFFF" d="M120.94 58.92 A16 16 0 0 1 132.50 36.00 L153.93 36.00 A16 16 0 0 1 166.80 42.49 L222.97 118.49 A16 16 0 0 1 222.97 137.51 L166.80 213.51 A16 16 0 0 1 153.93 220.00 L132.50 220.00 A16 16 0 0 1 120.94 197.08 L164.97 137.51 A16 16 0 0 0 164.97 118.49 Z"/>
+  <rect x="30" y="36" width="116" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="30" y="108" width="156" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="30" y="180" width="116" height="40" rx="20" fill="#FFFFFF"/>
   </g>
 
   </g>
@@ -194,42 +194,42 @@
 </svg>
 </g><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="1095.33" y="660" width="64" height="64" preserveAspectRatio="xMidYMid meet">
   <title id="s264-title">EPOS VZN Heavy path — Crimson</title>
-  <rect width="512" height="512" fill="#9E1218"/>
+  <rect width="512" height="512" rx="96" fill="#9E1218"/>
   <g transform="translate(88 88) scale(1.3125)">
-  <path fill="#FFFFFF" d="M100 36 H158 L226 128 L158 220 H100 L168 128 Z"/>
-  <rect x="26" y="36" width="116" height="40" rx="20" fill="#FFFFFF"/>
-  <rect x="26" y="108" width="156" height="40" rx="20" fill="#FFFFFF"/>
-  <rect x="26" y="180" width="116" height="40" rx="20" fill="#FFFFFF"/>
+  <path fill="#FFFFFF" d="M120.94 58.92 A16 16 0 0 1 132.50 36.00 L153.93 36.00 A16 16 0 0 1 166.80 42.49 L222.97 118.49 A16 16 0 0 1 222.97 137.51 L166.80 213.51 A16 16 0 0 1 153.93 220.00 L132.50 220.00 A16 16 0 0 1 120.94 197.08 L164.97 137.51 A16 16 0 0 0 164.97 118.49 Z"/>
+  <rect x="30" y="36" width="116" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="30" y="108" width="156" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="30" y="180" width="116" height="40" rx="20" fill="#FFFFFF"/>
   </g>
 </svg>
 </g><text x="1127.33" y="744" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">64px</text><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="1185.33" y="692" width="32" height="32" preserveAspectRatio="xMidYMid meet">
   <title id="s232-title">EPOS VZN Heavy path — Crimson</title>
-  <rect width="512" height="512" fill="#9E1218"/>
+  <rect width="512" height="512" rx="96" fill="#9E1218"/>
   <g transform="translate(88 88) scale(1.3125)">
-  <path fill="#FFFFFF" d="M100 36 H158 L226 128 L158 220 H100 L168 128 Z"/>
-  <rect x="26" y="36" width="116" height="40" rx="20" fill="#FFFFFF"/>
-  <rect x="26" y="108" width="156" height="40" rx="20" fill="#FFFFFF"/>
-  <rect x="26" y="180" width="116" height="40" rx="20" fill="#FFFFFF"/>
+  <path fill="#FFFFFF" d="M120.94 58.92 A16 16 0 0 1 132.50 36.00 L153.93 36.00 A16 16 0 0 1 166.80 42.49 L222.97 118.49 A16 16 0 0 1 222.97 137.51 L166.80 213.51 A16 16 0 0 1 153.93 220.00 L132.50 220.00 A16 16 0 0 1 120.94 197.08 L164.97 137.51 A16 16 0 0 0 164.97 118.49 Z"/>
+  <rect x="30" y="36" width="116" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="30" y="108" width="156" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="30" y="180" width="116" height="40" rx="20" fill="#FFFFFF"/>
   </g>
 </svg>
 </g><text x="1201.33" y="744" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">32px</text><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="1243.33" y="708" width="16" height="16" preserveAspectRatio="xMidYMid meet">
   <title id="s216-title">EPOS VZN Heavy path — Crimson</title>
-  <rect width="512" height="512" fill="#9E1218"/>
+  <rect width="512" height="512" rx="96" fill="#9E1218"/>
   <g transform="translate(88 88) scale(1.3125)">
-  <path fill="#FFFFFF" d="M100 36 H158 L226 128 L158 220 H100 L168 128 Z"/>
-  <rect x="26" y="36" width="116" height="40" rx="20" fill="#FFFFFF"/>
-  <rect x="26" y="108" width="156" height="40" rx="20" fill="#FFFFFF"/>
-  <rect x="26" y="180" width="116" height="40" rx="20" fill="#FFFFFF"/>
+  <path fill="#FFFFFF" d="M120.94 58.92 A16 16 0 0 1 132.50 36.00 L153.93 36.00 A16 16 0 0 1 166.80 42.49 L222.97 118.49 A16 16 0 0 1 222.97 137.51 L166.80 213.51 A16 16 0 0 1 153.93 220.00 L132.50 220.00 A16 16 0 0 1 120.94 197.08 L164.97 137.51 A16 16 0 0 0 164.97 118.49 Z"/>
+  <rect x="30" y="36" width="116" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="30" y="108" width="156" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="30" y="180" width="116" height="40" rx="20" fill="#FFFFFF"/>
   </g>
 </svg>
 </g><text x="1251.33" y="744" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">16px</text><text x="1095.3333333333335" y="780" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#161616">C · Crimson</text><text x="1095.3333333333335" y="814" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#555">A deeper red tile with the white mark.</text><rect x="60" y="952" width="474.667" height="774" rx="18" fill="#fff" stroke="#e4e4e0" stroke-width="1"/><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="90" y="992" width="414.667" height="300" preserveAspectRatio="xMidYMid meet">
   <title id="c3-title">EPOS VZN Heavy path — Gold</title>
-  <rect width="512" height="512" fill="#F6C445"/>
+  <rect width="512" height="512" rx="96" fill="#F6C445"/>
   <g transform="translate(88 88) scale(1.3125)">
-  <path fill="#111111" d="M100 36 H158 L226 128 L158 220 H100 L168 128 Z"/>
-  <rect x="26" y="36" width="116" height="40" rx="20" fill="#111111"/>
-  <rect x="26" y="108" width="156" height="40" rx="20" fill="#111111"/>
-  <rect x="26" y="180" width="116" height="40" rx="20" fill="#111111"/>
+  <path fill="#111111" d="M120.94 58.92 A16 16 0 0 1 132.50 36.00 L153.93 36.00 A16 16 0 0 1 166.80 42.49 L222.97 118.49 A16 16 0 0 1 222.97 137.51 L166.80 213.51 A16 16 0 0 1 153.93 220.00 L132.50 220.00 A16 16 0 0 1 120.94 197.08 L164.97 137.51 A16 16 0 0 0 164.97 118.49 Z"/>
+  <rect x="30" y="36" width="116" height="40" rx="20" fill="#111111"/>
+  <rect x="30" y="108" width="156" height="40" rx="20" fill="#111111"/>
+  <rect x="30" y="180" width="116" height="40" rx="20" fill="#111111"/>
   </g>
 </svg>
 </g><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 778 256" x="90" y="1316" width="414.667" height="120" preserveAspectRatio="xMidYMid meet">
@@ -242,12 +242,12 @@
   <g transform="translate(342.20 62) scale(0.257812)">
 
   <title id="l3-title">EPOS VZN Heavy path — Gold</title>
-  <rect width="512" height="512" fill="#F6C445"/>
+  <rect width="512" height="512" rx="96" fill="#F6C445"/>
   <g transform="translate(88 88) scale(1.3125)">
-  <path fill="#111111" d="M100 36 H158 L226 128 L158 220 H100 L168 128 Z"/>
-  <rect x="26" y="36" width="116" height="40" rx="20" fill="#111111"/>
-  <rect x="26" y="108" width="156" height="40" rx="20" fill="#111111"/>
-  <rect x="26" y="180" width="116" height="40" rx="20" fill="#111111"/>
+  <path fill="#111111" d="M120.94 58.92 A16 16 0 0 1 132.50 36.00 L153.93 36.00 A16 16 0 0 1 166.80 42.49 L222.97 118.49 A16 16 0 0 1 222.97 137.51 L166.80 213.51 A16 16 0 0 1 153.93 220.00 L132.50 220.00 A16 16 0 0 1 120.94 197.08 L164.97 137.51 A16 16 0 0 0 164.97 118.49 Z"/>
+  <rect x="30" y="36" width="116" height="40" rx="20" fill="#111111"/>
+  <rect x="30" y="108" width="156" height="40" rx="20" fill="#111111"/>
+  <rect x="30" y="180" width="116" height="40" rx="20" fill="#111111"/>
   </g>
 
   </g>
@@ -257,42 +257,42 @@
 </svg>
 </g><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="90" y="1462" width="64" height="64" preserveAspectRatio="xMidYMid meet">
   <title id="s364-title">EPOS VZN Heavy path — Gold</title>
-  <rect width="512" height="512" fill="#F6C445"/>
+  <rect width="512" height="512" rx="96" fill="#F6C445"/>
   <g transform="translate(88 88) scale(1.3125)">
-  <path fill="#111111" d="M100 36 H158 L226 128 L158 220 H100 L168 128 Z"/>
-  <rect x="26" y="36" width="116" height="40" rx="20" fill="#111111"/>
-  <rect x="26" y="108" width="156" height="40" rx="20" fill="#111111"/>
-  <rect x="26" y="180" width="116" height="40" rx="20" fill="#111111"/>
+  <path fill="#111111" d="M120.94 58.92 A16 16 0 0 1 132.50 36.00 L153.93 36.00 A16 16 0 0 1 166.80 42.49 L222.97 118.49 A16 16 0 0 1 222.97 137.51 L166.80 213.51 A16 16 0 0 1 153.93 220.00 L132.50 220.00 A16 16 0 0 1 120.94 197.08 L164.97 137.51 A16 16 0 0 0 164.97 118.49 Z"/>
+  <rect x="30" y="36" width="116" height="40" rx="20" fill="#111111"/>
+  <rect x="30" y="108" width="156" height="40" rx="20" fill="#111111"/>
+  <rect x="30" y="180" width="116" height="40" rx="20" fill="#111111"/>
   </g>
 </svg>
 </g><text x="122" y="1546" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">64px</text><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="180" y="1494" width="32" height="32" preserveAspectRatio="xMidYMid meet">
   <title id="s332-title">EPOS VZN Heavy path — Gold</title>
-  <rect width="512" height="512" fill="#F6C445"/>
+  <rect width="512" height="512" rx="96" fill="#F6C445"/>
   <g transform="translate(88 88) scale(1.3125)">
-  <path fill="#111111" d="M100 36 H158 L226 128 L158 220 H100 L168 128 Z"/>
-  <rect x="26" y="36" width="116" height="40" rx="20" fill="#111111"/>
-  <rect x="26" y="108" width="156" height="40" rx="20" fill="#111111"/>
-  <rect x="26" y="180" width="116" height="40" rx="20" fill="#111111"/>
+  <path fill="#111111" d="M120.94 58.92 A16 16 0 0 1 132.50 36.00 L153.93 36.00 A16 16 0 0 1 166.80 42.49 L222.97 118.49 A16 16 0 0 1 222.97 137.51 L166.80 213.51 A16 16 0 0 1 153.93 220.00 L132.50 220.00 A16 16 0 0 1 120.94 197.08 L164.97 137.51 A16 16 0 0 0 164.97 118.49 Z"/>
+  <rect x="30" y="36" width="116" height="40" rx="20" fill="#111111"/>
+  <rect x="30" y="108" width="156" height="40" rx="20" fill="#111111"/>
+  <rect x="30" y="180" width="116" height="40" rx="20" fill="#111111"/>
   </g>
 </svg>
 </g><text x="196" y="1546" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">32px</text><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="238" y="1510" width="16" height="16" preserveAspectRatio="xMidYMid meet">
   <title id="s316-title">EPOS VZN Heavy path — Gold</title>
-  <rect width="512" height="512" fill="#F6C445"/>
+  <rect width="512" height="512" rx="96" fill="#F6C445"/>
   <g transform="translate(88 88) scale(1.3125)">
-  <path fill="#111111" d="M100 36 H158 L226 128 L158 220 H100 L168 128 Z"/>
-  <rect x="26" y="36" width="116" height="40" rx="20" fill="#111111"/>
-  <rect x="26" y="108" width="156" height="40" rx="20" fill="#111111"/>
-  <rect x="26" y="180" width="116" height="40" rx="20" fill="#111111"/>
+  <path fill="#111111" d="M120.94 58.92 A16 16 0 0 1 132.50 36.00 L153.93 36.00 A16 16 0 0 1 166.80 42.49 L222.97 118.49 A16 16 0 0 1 222.97 137.51 L166.80 213.51 A16 16 0 0 1 153.93 220.00 L132.50 220.00 A16 16 0 0 1 120.94 197.08 L164.97 137.51 A16 16 0 0 0 164.97 118.49 Z"/>
+  <rect x="30" y="36" width="116" height="40" rx="20" fill="#111111"/>
+  <rect x="30" y="108" width="156" height="40" rx="20" fill="#111111"/>
+  <rect x="30" y="180" width="116" height="40" rx="20" fill="#111111"/>
   </g>
 </svg>
 </g><text x="246" y="1546" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">16px</text><text x="90.0" y="1582" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#161616">D · Gold</text><text x="90.0" y="1616" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#555">Black mark on a gold tile.</text><rect x="562.667" y="952" width="474.667" height="774" rx="18" fill="#fff" stroke="#e4e4e0" stroke-width="1"/><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="592.667" y="992" width="414.667" height="300" preserveAspectRatio="xMidYMid meet">
   <title id="c4-title">EPOS VZN Heavy path — Ink</title>
-  <rect width="512" height="512" fill="#141414"/>
+  <rect width="512" height="512" rx="96" fill="#141414"/>
   <g transform="translate(88 88) scale(1.3125)">
-  <path fill="#FF6A1A" d="M100 36 H158 L226 128 L158 220 H100 L168 128 Z"/>
-  <rect x="26" y="36" width="116" height="40" rx="20" fill="#FF6A1A"/>
-  <rect x="26" y="108" width="156" height="40" rx="20" fill="#FF6A1A"/>
-  <rect x="26" y="180" width="116" height="40" rx="20" fill="#FF6A1A"/>
+  <path fill="#FF6A1A" d="M120.94 58.92 A16 16 0 0 1 132.50 36.00 L153.93 36.00 A16 16 0 0 1 166.80 42.49 L222.97 118.49 A16 16 0 0 1 222.97 137.51 L166.80 213.51 A16 16 0 0 1 153.93 220.00 L132.50 220.00 A16 16 0 0 1 120.94 197.08 L164.97 137.51 A16 16 0 0 0 164.97 118.49 Z"/>
+  <rect x="30" y="36" width="116" height="40" rx="20" fill="#FF6A1A"/>
+  <rect x="30" y="108" width="156" height="40" rx="20" fill="#FF6A1A"/>
+  <rect x="30" y="180" width="116" height="40" rx="20" fill="#FF6A1A"/>
   </g>
 </svg>
 </g><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 778 256" x="592.667" y="1316" width="414.667" height="120" preserveAspectRatio="xMidYMid meet">
@@ -305,12 +305,12 @@
   <g transform="translate(342.20 62) scale(0.257812)">
 
   <title id="l4-title">EPOS VZN Heavy path — Ink</title>
-  <rect width="512" height="512" fill="#141414"/>
+  <rect width="512" height="512" rx="96" fill="#141414"/>
   <g transform="translate(88 88) scale(1.3125)">
-  <path fill="#FF6A1A" d="M100 36 H158 L226 128 L158 220 H100 L168 128 Z"/>
-  <rect x="26" y="36" width="116" height="40" rx="20" fill="#FF6A1A"/>
-  <rect x="26" y="108" width="156" height="40" rx="20" fill="#FF6A1A"/>
-  <rect x="26" y="180" width="116" height="40" rx="20" fill="#FF6A1A"/>
+  <path fill="#FF6A1A" d="M120.94 58.92 A16 16 0 0 1 132.50 36.00 L153.93 36.00 A16 16 0 0 1 166.80 42.49 L222.97 118.49 A16 16 0 0 1 222.97 137.51 L166.80 213.51 A16 16 0 0 1 153.93 220.00 L132.50 220.00 A16 16 0 0 1 120.94 197.08 L164.97 137.51 A16 16 0 0 0 164.97 118.49 Z"/>
+  <rect x="30" y="36" width="116" height="40" rx="20" fill="#FF6A1A"/>
+  <rect x="30" y="108" width="156" height="40" rx="20" fill="#FF6A1A"/>
+  <rect x="30" y="180" width="116" height="40" rx="20" fill="#FF6A1A"/>
   </g>
 
   </g>
@@ -320,42 +320,42 @@
 </svg>
 </g><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="592.667" y="1462" width="64" height="64" preserveAspectRatio="xMidYMid meet">
   <title id="s464-title">EPOS VZN Heavy path — Ink</title>
-  <rect width="512" height="512" fill="#141414"/>
+  <rect width="512" height="512" rx="96" fill="#141414"/>
   <g transform="translate(88 88) scale(1.3125)">
-  <path fill="#FF6A1A" d="M100 36 H158 L226 128 L158 220 H100 L168 128 Z"/>
-  <rect x="26" y="36" width="116" height="40" rx="20" fill="#FF6A1A"/>
-  <rect x="26" y="108" width="156" height="40" rx="20" fill="#FF6A1A"/>
-  <rect x="26" y="180" width="116" height="40" rx="20" fill="#FF6A1A"/>
+  <path fill="#FF6A1A" d="M120.94 58.92 A16 16 0 0 1 132.50 36.00 L153.93 36.00 A16 16 0 0 1 166.80 42.49 L222.97 118.49 A16 16 0 0 1 222.97 137.51 L166.80 213.51 A16 16 0 0 1 153.93 220.00 L132.50 220.00 A16 16 0 0 1 120.94 197.08 L164.97 137.51 A16 16 0 0 0 164.97 118.49 Z"/>
+  <rect x="30" y="36" width="116" height="40" rx="20" fill="#FF6A1A"/>
+  <rect x="30" y="108" width="156" height="40" rx="20" fill="#FF6A1A"/>
+  <rect x="30" y="180" width="116" height="40" rx="20" fill="#FF6A1A"/>
   </g>
 </svg>
 </g><text x="624.667" y="1546" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">64px</text><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="682.667" y="1494" width="32" height="32" preserveAspectRatio="xMidYMid meet">
   <title id="s432-title">EPOS VZN Heavy path — Ink</title>
-  <rect width="512" height="512" fill="#141414"/>
+  <rect width="512" height="512" rx="96" fill="#141414"/>
   <g transform="translate(88 88) scale(1.3125)">
-  <path fill="#FF6A1A" d="M100 36 H158 L226 128 L158 220 H100 L168 128 Z"/>
-  <rect x="26" y="36" width="116" height="40" rx="20" fill="#FF6A1A"/>
-  <rect x="26" y="108" width="156" height="40" rx="20" fill="#FF6A1A"/>
-  <rect x="26" y="180" width="116" height="40" rx="20" fill="#FF6A1A"/>
+  <path fill="#FF6A1A" d="M120.94 58.92 A16 16 0 0 1 132.50 36.00 L153.93 36.00 A16 16 0 0 1 166.80 42.49 L222.97 118.49 A16 16 0 0 1 222.97 137.51 L166.80 213.51 A16 16 0 0 1 153.93 220.00 L132.50 220.00 A16 16 0 0 1 120.94 197.08 L164.97 137.51 A16 16 0 0 0 164.97 118.49 Z"/>
+  <rect x="30" y="36" width="116" height="40" rx="20" fill="#FF6A1A"/>
+  <rect x="30" y="108" width="156" height="40" rx="20" fill="#FF6A1A"/>
+  <rect x="30" y="180" width="116" height="40" rx="20" fill="#FF6A1A"/>
   </g>
 </svg>
 </g><text x="698.667" y="1546" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">32px</text><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="740.667" y="1510" width="16" height="16" preserveAspectRatio="xMidYMid meet">
   <title id="s416-title">EPOS VZN Heavy path — Ink</title>
-  <rect width="512" height="512" fill="#141414"/>
+  <rect width="512" height="512" rx="96" fill="#141414"/>
   <g transform="translate(88 88) scale(1.3125)">
-  <path fill="#FF6A1A" d="M100 36 H158 L226 128 L158 220 H100 L168 128 Z"/>
-  <rect x="26" y="36" width="116" height="40" rx="20" fill="#FF6A1A"/>
-  <rect x="26" y="108" width="156" height="40" rx="20" fill="#FF6A1A"/>
-  <rect x="26" y="180" width="116" height="40" rx="20" fill="#FF6A1A"/>
+  <path fill="#FF6A1A" d="M120.94 58.92 A16 16 0 0 1 132.50 36.00 L153.93 36.00 A16 16 0 0 1 166.80 42.49 L222.97 118.49 A16 16 0 0 1 222.97 137.51 L166.80 213.51 A16 16 0 0 1 153.93 220.00 L132.50 220.00 A16 16 0 0 1 120.94 197.08 L164.97 137.51 A16 16 0 0 0 164.97 118.49 Z"/>
+  <rect x="30" y="36" width="116" height="40" rx="20" fill="#FF6A1A"/>
+  <rect x="30" y="108" width="156" height="40" rx="20" fill="#FF6A1A"/>
+  <rect x="30" y="180" width="116" height="40" rx="20" fill="#FF6A1A"/>
   </g>
 </svg>
 </g><text x="748.667" y="1546" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">16px</text><text x="592.6666666666667" y="1582" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#161616">E · Ink</text><text x="592.6666666666667" y="1616" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#555">Orange mark on a near-black tile.</text><rect x="1065.33" y="952" width="474.667" height="774" rx="18" fill="#fff" stroke="#e4e4e0" stroke-width="1"/><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="1095.33" y="992" width="414.667" height="300" preserveAspectRatio="xMidYMid meet">
   <title id="c5-title">EPOS VZN Heavy path — Paper</title>
-  <rect x="4" y="4" width="504" height="504" fill="#FFFFFF" stroke="#E4DFD6" stroke-width="8"/>
+  <rect x="4" y="4" width="504" height="504" rx="92" fill="#FFFFFF" stroke="#E4DFD6" stroke-width="8"/>
   <g transform="translate(88 88) scale(1.3125)">
-  <path fill="#E23C14" d="M100 36 H158 L226 128 L158 220 H100 L168 128 Z"/>
-  <rect x="26" y="36" width="116" height="40" rx="20" fill="#E23C14"/>
-  <rect x="26" y="108" width="156" height="40" rx="20" fill="#E23C14"/>
-  <rect x="26" y="180" width="116" height="40" rx="20" fill="#E23C14"/>
+  <path fill="#E23C14" d="M120.94 58.92 A16 16 0 0 1 132.50 36.00 L153.93 36.00 A16 16 0 0 1 166.80 42.49 L222.97 118.49 A16 16 0 0 1 222.97 137.51 L166.80 213.51 A16 16 0 0 1 153.93 220.00 L132.50 220.00 A16 16 0 0 1 120.94 197.08 L164.97 137.51 A16 16 0 0 0 164.97 118.49 Z"/>
+  <rect x="30" y="36" width="116" height="40" rx="20" fill="#E23C14"/>
+  <rect x="30" y="108" width="156" height="40" rx="20" fill="#E23C14"/>
+  <rect x="30" y="180" width="116" height="40" rx="20" fill="#E23C14"/>
   </g>
 </svg>
 </g><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 778 256" x="1095.33" y="1316" width="414.667" height="120" preserveAspectRatio="xMidYMid meet">
@@ -368,12 +368,12 @@
   <g transform="translate(342.20 62) scale(0.257812)">
 
   <title id="l5-title">EPOS VZN Heavy path — Paper</title>
-  <rect x="4" y="4" width="504" height="504" fill="#FFFFFF" stroke="#E4DFD6" stroke-width="8"/>
+  <rect x="4" y="4" width="504" height="504" rx="92" fill="#FFFFFF" stroke="#E4DFD6" stroke-width="8"/>
   <g transform="translate(88 88) scale(1.3125)">
-  <path fill="#E23C14" d="M100 36 H158 L226 128 L158 220 H100 L168 128 Z"/>
-  <rect x="26" y="36" width="116" height="40" rx="20" fill="#E23C14"/>
-  <rect x="26" y="108" width="156" height="40" rx="20" fill="#E23C14"/>
-  <rect x="26" y="180" width="116" height="40" rx="20" fill="#E23C14"/>
+  <path fill="#E23C14" d="M120.94 58.92 A16 16 0 0 1 132.50 36.00 L153.93 36.00 A16 16 0 0 1 166.80 42.49 L222.97 118.49 A16 16 0 0 1 222.97 137.51 L166.80 213.51 A16 16 0 0 1 153.93 220.00 L132.50 220.00 A16 16 0 0 1 120.94 197.08 L164.97 137.51 A16 16 0 0 0 164.97 118.49 Z"/>
+  <rect x="30" y="36" width="116" height="40" rx="20" fill="#E23C14"/>
+  <rect x="30" y="108" width="156" height="40" rx="20" fill="#E23C14"/>
+  <rect x="30" y="180" width="116" height="40" rx="20" fill="#E23C14"/>
   </g>
 
   </g>
@@ -383,32 +383,32 @@
 </svg>
 </g><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="1095.33" y="1462" width="64" height="64" preserveAspectRatio="xMidYMid meet">
   <title id="s564-title">EPOS VZN Heavy path — Paper</title>
-  <rect x="4" y="4" width="504" height="504" fill="#FFFFFF" stroke="#E4DFD6" stroke-width="8"/>
+  <rect x="4" y="4" width="504" height="504" rx="92" fill="#FFFFFF" stroke="#E4DFD6" stroke-width="8"/>
   <g transform="translate(88 88) scale(1.3125)">
-  <path fill="#E23C14" d="M100 36 H158 L226 128 L158 220 H100 L168 128 Z"/>
-  <rect x="26" y="36" width="116" height="40" rx="20" fill="#E23C14"/>
-  <rect x="26" y="108" width="156" height="40" rx="20" fill="#E23C14"/>
-  <rect x="26" y="180" width="116" height="40" rx="20" fill="#E23C14"/>
+  <path fill="#E23C14" d="M120.94 58.92 A16 16 0 0 1 132.50 36.00 L153.93 36.00 A16 16 0 0 1 166.80 42.49 L222.97 118.49 A16 16 0 0 1 222.97 137.51 L166.80 213.51 A16 16 0 0 1 153.93 220.00 L132.50 220.00 A16 16 0 0 1 120.94 197.08 L164.97 137.51 A16 16 0 0 0 164.97 118.49 Z"/>
+  <rect x="30" y="36" width="116" height="40" rx="20" fill="#E23C14"/>
+  <rect x="30" y="108" width="156" height="40" rx="20" fill="#E23C14"/>
+  <rect x="30" y="180" width="116" height="40" rx="20" fill="#E23C14"/>
   </g>
 </svg>
 </g><text x="1127.33" y="1546" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">64px</text><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="1185.33" y="1494" width="32" height="32" preserveAspectRatio="xMidYMid meet">
   <title id="s532-title">EPOS VZN Heavy path — Paper</title>
-  <rect x="4" y="4" width="504" height="504" fill="#FFFFFF" stroke="#E4DFD6" stroke-width="8"/>
+  <rect x="4" y="4" width="504" height="504" rx="92" fill="#FFFFFF" stroke="#E4DFD6" stroke-width="8"/>
   <g transform="translate(88 88) scale(1.3125)">
-  <path fill="#E23C14" d="M100 36 H158 L226 128 L158 220 H100 L168 128 Z"/>
-  <rect x="26" y="36" width="116" height="40" rx="20" fill="#E23C14"/>
-  <rect x="26" y="108" width="156" height="40" rx="20" fill="#E23C14"/>
-  <rect x="26" y="180" width="116" height="40" rx="20" fill="#E23C14"/>
+  <path fill="#E23C14" d="M120.94 58.92 A16 16 0 0 1 132.50 36.00 L153.93 36.00 A16 16 0 0 1 166.80 42.49 L222.97 118.49 A16 16 0 0 1 222.97 137.51 L166.80 213.51 A16 16 0 0 1 153.93 220.00 L132.50 220.00 A16 16 0 0 1 120.94 197.08 L164.97 137.51 A16 16 0 0 0 164.97 118.49 Z"/>
+  <rect x="30" y="36" width="116" height="40" rx="20" fill="#E23C14"/>
+  <rect x="30" y="108" width="156" height="40" rx="20" fill="#E23C14"/>
+  <rect x="30" y="180" width="116" height="40" rx="20" fill="#E23C14"/>
   </g>
 </svg>
 </g><text x="1201.33" y="1546" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">32px</text><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="1243.33" y="1510" width="16" height="16" preserveAspectRatio="xMidYMid meet">
   <title id="s516-title">EPOS VZN Heavy path — Paper</title>
-  <rect x="4" y="4" width="504" height="504" fill="#FFFFFF" stroke="#E4DFD6" stroke-width="8"/>
+  <rect x="4" y="4" width="504" height="504" rx="92" fill="#FFFFFF" stroke="#E4DFD6" stroke-width="8"/>
   <g transform="translate(88 88) scale(1.3125)">
-  <path fill="#E23C14" d="M100 36 H158 L226 128 L158 220 H100 L168 128 Z"/>
-  <rect x="26" y="36" width="116" height="40" rx="20" fill="#E23C14"/>
-  <rect x="26" y="108" width="156" height="40" rx="20" fill="#E23C14"/>
-  <rect x="26" y="180" width="116" height="40" rx="20" fill="#E23C14"/>
+  <path fill="#E23C14" d="M120.94 58.92 A16 16 0 0 1 132.50 36.00 L153.93 36.00 A16 16 0 0 1 166.80 42.49 L222.97 118.49 A16 16 0 0 1 222.97 137.51 L166.80 213.51 A16 16 0 0 1 153.93 220.00 L132.50 220.00 A16 16 0 0 1 120.94 197.08 L164.97 137.51 A16 16 0 0 0 164.97 118.49 Z"/>
+  <rect x="30" y="36" width="116" height="40" rx="20" fill="#E23C14"/>
+  <rect x="30" y="108" width="156" height="40" rx="20" fill="#E23C14"/>
+  <rect x="30" y="180" width="116" height="40" rx="20" fill="#E23C14"/>
   </g>
 </svg>
 </g><text x="1251.33" y="1546" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">16px</text><text x="1095.3333333333335" y="1582" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#161616">F · Paper</text><text x="1095.3333333333335" y="1616" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#555">Orange mark on white, for light pages.</text></svg>

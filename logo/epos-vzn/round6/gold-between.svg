@@ -8,12 +8,12 @@
   <g transform="translate(342.20 62) scale(0.257812)">
 
   <title id="title">EPOS VZN Heavy path — Gold</title>
-  <rect width="512" height="512" fill="#F6C445"/>
+  <rect width="512" height="512" rx="96" fill="#F6C445"/>
   <g transform="translate(88 88) scale(1.3125)">
-  <path fill="#111111" d="M100 36 H158 L226 128 L158 220 H100 L168 128 Z"/>
-  <rect x="26" y="36" width="116" height="40" rx="20" fill="#111111"/>
-  <rect x="26" y="108" width="156" height="40" rx="20" fill="#111111"/>
-  <rect x="26" y="180" width="116" height="40" rx="20" fill="#111111"/>
+  <path fill="#111111" d="M120.94 58.92 A16 16 0 0 1 132.50 36.00 L153.93 36.00 A16 16 0 0 1 166.80 42.49 L222.97 118.49 A16 16 0 0 1 222.97 137.51 L166.80 213.51 A16 16 0 0 1 153.93 220.00 L132.50 220.00 A16 16 0 0 1 120.94 197.08 L164.97 137.51 A16 16 0 0 0 164.97 118.49 Z"/>
+  <rect x="30" y="36" width="116" height="40" rx="20" fill="#111111"/>
+  <rect x="30" y="108" width="156" height="40" rx="20" fill="#111111"/>
+  <rect x="30" y="180" width="116" height="40" rx="20" fill="#111111"/>
   </g>
 
   </g>

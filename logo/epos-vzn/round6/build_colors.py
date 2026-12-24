@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Heavy path, same geometry, six colour treatments."""
+"""Heavy path with rounded chevron edges, in six colour treatments."""
 
 import importlib.util
 from pathlib import Path
@@ -11,10 +11,17 @@ spec = importlib.util.spec_from_file_location("lockups", ROUND2 / "make_lockups.
 lockups = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(lockups)
 
-MARK = """  <path fill="{mark}" d="M100 36 H158 L226 128 L158 220 H100 L168 128 Z"/>
-  <rect x="26" y="36" width="116" height="40" rx="20" fill="{mark}"/>
-  <rect x="26" y="108" width="156" height="40" rx="20" fill="{mark}"/>
-  <rect x="26" y="180" width="116" height="40" rx="20" fill="{mark}"/>"""
+# Chevron corners use a 16-unit radius. Bar ends stay capsules at radius 20.
+CHEVRON = (
+    "M120.94 58.92 A16 16 0 0 1 132.50 36.00 L153.93 36.00 "
+    "A16 16 0 0 1 166.80 42.49 L222.97 118.49 A16 16 0 0 1 222.97 137.51 "
+    "L166.80 213.51 A16 16 0 0 1 153.93 220.00 L132.50 220.00 "
+    "A16 16 0 0 1 120.94 197.08 L164.97 137.51 A16 16 0 0 0 164.97 118.49 Z"
+)
+MARK = """  <path fill="{mark}" d=\"""" + CHEVRON + """\"/>
+  <rect x="30" y="36" width="116" height="40" rx="20" fill="{mark}"/>
+  <rect x="30" y="108" width="156" height="40" rx="20" fill="{mark}"/>
+  <rect x="30" y="180" width="116" height="40" rx="20" fill="{mark}"/>"""
 
 # Each treatment: tile fill, mark colour, lockup bar, word colour, and whether
 # the lockup shows the full tile or the mark alone.
@@ -102,7 +109,11 @@ def tile_svg(variant: dict) -> str:
         fill = f'fill="{variant["tile"]}"'
         if variant.get("edge"):
             fill += f' stroke="{variant["edge"]}" stroke-width="8"'
-    box = 'x="4" y="4" width="504" height="504"' if variant.get("edge") else 'width="512" height="512"'
+    box = (
+        'x="4" y="4" width="504" height="504" rx="92"'
+        if variant.get("edge")
+        else 'width="512" height="512" rx="96"'
+    )
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="title">
   <title id="title">EPOS VZN Heavy path — {variant["title"]}</title>
 {defs}  <rect {box} {fill}/>
