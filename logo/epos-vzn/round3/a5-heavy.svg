@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">EPOS VZN A5 — Heavy merged path</title>
+  <!-- Thicker bars and chevron for a stronger app-icon silhouette. -->
+  <path fill="#111111" d="M100 36 H158 L226 128 L158 220 H100 L168 128 Z"/>
+  <rect x="26" y="36" width="116" height="40" rx="20" fill="#111111"/>
+  <rect x="26" y="108" width="156" height="40" rx="20" fill="#111111"/>
+  <rect x="26" y="180" width="116" height="40" rx="20" fill="#111111"/>
+</svg>

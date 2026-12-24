@@ -1,0 +1,699 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="1786" viewBox="0 0 1600 1786"><rect width="1600" height="1786" fill="#f7f7f4"/><text x="60" y="78" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" fill="#161616">EPOS VZN — more versions</text><text x="60" y="116" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#6b6b6b">Refined merged-path marks, plus pin versions from the new example.</text><rect x="60" y="150" width="474.667" height="774" rx="18" fill="#fff" stroke="#161616" stroke-width="2"/><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="90" y="190" width="414.667" height="300" preserveAspectRatio="xMidYMid meet">
+  <title id="c0-title">a5-heavy tile</title>
+  <defs>
+    <linearGradient id="c0-tile" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#F01F25"/>
+      <stop offset="0.45" stop-color="#EF7124"/>
+      <stop offset="1" stop-color="#F19B22"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#c0-tile)"/>
+  <g transform="translate(88 88) scale(1.3125)">
+
+  <title id="c0-title">EPOS VZN A5 — Heavy merged path</title>
+  <!-- Thicker bars and chevron for a stronger app-icon silhouette. -->
+  <path fill="#FFFFFF" d="M100 36 H158 L226 128 L158 220 H100 L168 128 Z"/>
+  <rect x="26" y="36" width="116" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="26" y="108" width="156" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="26" y="180" width="116" height="40" rx="20" fill="#FFFFFF"/>
+
+  </g>
+</svg>
+</g><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 778 256" x="90" y="514" width="414.667" height="120" preserveAspectRatio="xMidYMid meet">
+  <title id="l0-title">EPOS VZN a5, mark between the words</title>
+  <rect width="778" height="256" fill="#111111"/>
+  <path fill="#FFFFFF" transform="translate(24.00 88.00) scale(1.0500)" d="M0 0 H58 V14 H14 V33 H50 V47 H14 V66 H58 V80 H0 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" transform="translate(95.40 88.00) scale(1.0500)" d="M0 0 H34 C48 0 56 10 56 24 C56 38 48 48 34 48 H14 V80 H0 Z M14 14 V34 H32 C38 34 42 30 42 24 C42 18 38 14 32 14 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" transform="translate(164.70 88.00) scale(1.0500)" d="M36 0 C56 0 72 16 72 40 C72 64 56 80 36 80 C16 80 0 64 0 40 C0 16 16 0 36 0 Z M36 14 C26 14 16 24 16 40 C16 56 26 66 36 66 C46 66 56 56 56 40 C56 24 46 14 36 14 Z"/>
+  <path fill="#FFFFFF" transform="translate(250.80 88.00) scale(1.0500)" d="M50 16 C46 6 36 0 24 0 C10 0 0 8 0 20 C0 32 8 38 24 42 C36 45 42 48 42 56 C42 64 34 68 24 68 C14 68 8 62 6 54 L0 60 C4 74 14 80 26 80 C42 80 54 70 54 56 C54 42 44 36 28 32 C16 29 12 26 12 20 C12 12 18 10 26 10 C34 10 40 14 42 20 Z"/>
+  <g transform="translate(342.20 62) scale(0.257812)">
+    
+  <title id="l0-title">a5-heavy tile</title>
+  <defs>
+    <linearGradient id="l0-tile-a5" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#F01F25"/>
+      <stop offset="0.45" stop-color="#EF7124"/>
+      <stop offset="1" stop-color="#F19B22"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#l0-tile-a5)"/>
+  <g transform="translate(88 88) scale(1.3125)">
+
+  <title id="l0-title">EPOS VZN A5 — Heavy merged path</title>
+  <!-- Thicker bars and chevron for a stronger app-icon silhouette. -->
+  <path fill="#FFFFFF" d="M100 36 H158 L226 128 L158 220 H100 L168 128 Z"/>
+  <rect x="26" y="36" width="116" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="26" y="108" width="156" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="26" y="180" width="116" height="40" rx="20" fill="#FFFFFF"/>
+
+  </g>
+
+  </g>
+  <path fill="#FFFFFF" transform="translate(494.20 88.00) scale(1.0500)" d="M0 0 H20 L46 62 L72 0 H92 L56 80 H36 Z"/>
+  <path fill="#FFFFFF" transform="translate(601.30 88.00) scale(1.0500)" d="M0 0 H58 V14 H22 L58 66 V80 H0 V66 H36 L0 14 Z"/>
+  <path fill="#FFFFFF" transform="translate(672.70 88.00) scale(1.0500)" d="M0 0 H14 V52 L54 0 H68 V80 H54 V28 L14 80 H0 Z"/>
+</svg>
+</g><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="90" y="660" width="64" height="64" preserveAspectRatio="xMidYMid meet">
+  <title id="s064-title">a5-heavy tile</title>
+  <defs>
+    <linearGradient id="s064-tile" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#F01F25"/>
+      <stop offset="0.45" stop-color="#EF7124"/>
+      <stop offset="1" stop-color="#F19B22"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#s064-tile)"/>
+  <g transform="translate(88 88) scale(1.3125)">
+
+  <title id="s064-title">EPOS VZN A5 — Heavy merged path</title>
+  <!-- Thicker bars and chevron for a stronger app-icon silhouette. -->
+  <path fill="#FFFFFF" d="M100 36 H158 L226 128 L158 220 H100 L168 128 Z"/>
+  <rect x="26" y="36" width="116" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="26" y="108" width="156" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="26" y="180" width="116" height="40" rx="20" fill="#FFFFFF"/>
+
+  </g>
+</svg>
+</g><text x="122" y="744" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">64px</text><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="180" y="692" width="32" height="32" preserveAspectRatio="xMidYMid meet">
+  <title id="s032-title">a5-heavy tile</title>
+  <defs>
+    <linearGradient id="s032-tile" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#F01F25"/>
+      <stop offset="0.45" stop-color="#EF7124"/>
+      <stop offset="1" stop-color="#F19B22"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#s032-tile)"/>
+  <g transform="translate(88 88) scale(1.3125)">
+
+  <title id="s032-title">EPOS VZN A5 — Heavy merged path</title>
+  <!-- Thicker bars and chevron for a stronger app-icon silhouette. -->
+  <path fill="#FFFFFF" d="M100 36 H158 L226 128 L158 220 H100 L168 128 Z"/>
+  <rect x="26" y="36" width="116" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="26" y="108" width="156" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="26" y="180" width="116" height="40" rx="20" fill="#FFFFFF"/>
+
+  </g>
+</svg>
+</g><text x="196" y="744" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">32px</text><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="238" y="708" width="16" height="16" preserveAspectRatio="xMidYMid meet">
+  <title id="s016-title">a5-heavy tile</title>
+  <defs>
+    <linearGradient id="s016-tile" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#F01F25"/>
+      <stop offset="0.45" stop-color="#EF7124"/>
+      <stop offset="1" stop-color="#F19B22"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#s016-tile)"/>
+  <g transform="translate(88 88) scale(1.3125)">
+
+  <title id="s016-title">EPOS VZN A5 — Heavy merged path</title>
+  <!-- Thicker bars and chevron for a stronger app-icon silhouette. -->
+  <path fill="#FFFFFF" d="M100 36 H158 L226 128 L158 220 H100 L168 128 Z"/>
+  <rect x="26" y="36" width="116" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="26" y="108" width="156" height="40" rx="20" fill="#FFFFFF"/>
+  <rect x="26" y="180" width="116" height="40" rx="20" fill="#FFFFFF"/>
+
+  </g>
+</svg>
+</g><text x="246" y="744" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">16px</text><text x="90.0" y="780" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#161616">A · Heavy path</text><text x="90.0" y="808" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#161616" letter-spacing="1.5">RECOMMENDED</text><text x="90.0" y="842" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#555">Thicker merged bars and chevron. Holds at</text><text x="90.0" y="868" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#555">small sizes.</text><rect x="562.667" y="150" width="474.667" height="774" rx="18" fill="#fff" stroke="#e4e4e0" stroke-width="1"/><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="592.667" y="190" width="414.667" height="300" preserveAspectRatio="xMidYMid meet">
+  <title id="c1-title">a2-soft-tip tile</title>
+  <defs>
+    <linearGradient id="c1-tile" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#F01F25"/>
+      <stop offset="0.45" stop-color="#EF7124"/>
+      <stop offset="1" stop-color="#F19B22"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#c1-tile)"/>
+  <g transform="translate(88 88) scale(1.3125)">
+
+  <title id="c1-title">EPOS VZN A2 — Soft tip</title>
+  <!-- Same merged path, with a rounded forward tip. -->
+  <path fill="#FFFFFF" d="M104 42 H152 L206 112 Q222 128 206 144 L152 214 H104 L166 128 Z"/>
+  <rect x="30" y="42" width="112" height="34" rx="17" fill="#FFFFFF"/>
+  <rect x="30" y="111" width="148" height="34" rx="17" fill="#FFFFFF"/>
+  <rect x="30" y="180" width="112" height="34" rx="17" fill="#FFFFFF"/>
+
+  </g>
+</svg>
+</g><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 778 256" x="592.667" y="514" width="414.667" height="120" preserveAspectRatio="xMidYMid meet">
+  <title id="l1-title">EPOS VZN a2, mark between the words</title>
+  <rect width="778" height="256" fill="#111111"/>
+  <path fill="#FFFFFF" transform="translate(24.00 88.00) scale(1.0500)" d="M0 0 H58 V14 H14 V33 H50 V47 H14 V66 H58 V80 H0 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" transform="translate(95.40 88.00) scale(1.0500)" d="M0 0 H34 C48 0 56 10 56 24 C56 38 48 48 34 48 H14 V80 H0 Z M14 14 V34 H32 C38 34 42 30 42 24 C42 18 38 14 32 14 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" transform="translate(164.70 88.00) scale(1.0500)" d="M36 0 C56 0 72 16 72 40 C72 64 56 80 36 80 C16 80 0 64 0 40 C0 16 16 0 36 0 Z M36 14 C26 14 16 24 16 40 C16 56 26 66 36 66 C46 66 56 56 56 40 C56 24 46 14 36 14 Z"/>
+  <path fill="#FFFFFF" transform="translate(250.80 88.00) scale(1.0500)" d="M50 16 C46 6 36 0 24 0 C10 0 0 8 0 20 C0 32 8 38 24 42 C36 45 42 48 42 56 C42 64 34 68 24 68 C14 68 8 62 6 54 L0 60 C4 74 14 80 26 80 C42 80 54 70 54 56 C54 42 44 36 28 32 C16 29 12 26 12 20 C12 12 18 10 26 10 C34 10 40 14 42 20 Z"/>
+  <g transform="translate(342.20 62) scale(0.257812)">
+    
+  <title id="l1-title">a2-soft-tip tile</title>
+  <defs>
+    <linearGradient id="l1-tile-a2" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#F01F25"/>
+      <stop offset="0.45" stop-color="#EF7124"/>
+      <stop offset="1" stop-color="#F19B22"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#l1-tile-a2)"/>
+  <g transform="translate(88 88) scale(1.3125)">
+
+  <title id="l1-title">EPOS VZN A2 — Soft tip</title>
+  <!-- Same merged path, with a rounded forward tip. -->
+  <path fill="#FFFFFF" d="M104 42 H152 L206 112 Q222 128 206 144 L152 214 H104 L166 128 Z"/>
+  <rect x="30" y="42" width="112" height="34" rx="17" fill="#FFFFFF"/>
+  <rect x="30" y="111" width="148" height="34" rx="17" fill="#FFFFFF"/>
+  <rect x="30" y="180" width="112" height="34" rx="17" fill="#FFFFFF"/>
+
+  </g>
+
+  </g>
+  <path fill="#FFFFFF" transform="translate(494.20 88.00) scale(1.0500)" d="M0 0 H20 L46 62 L72 0 H92 L56 80 H36 Z"/>
+  <path fill="#FFFFFF" transform="translate(601.30 88.00) scale(1.0500)" d="M0 0 H58 V14 H22 L58 66 V80 H0 V66 H36 L0 14 Z"/>
+  <path fill="#FFFFFF" transform="translate(672.70 88.00) scale(1.0500)" d="M0 0 H14 V52 L54 0 H68 V80 H54 V28 L14 80 H0 Z"/>
+</svg>
+</g><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="592.667" y="660" width="64" height="64" preserveAspectRatio="xMidYMid meet">
+  <title id="s164-title">a2-soft-tip tile</title>
+  <defs>
+    <linearGradient id="s164-tile" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#F01F25"/>
+      <stop offset="0.45" stop-color="#EF7124"/>
+      <stop offset="1" stop-color="#F19B22"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#s164-tile)"/>
+  <g transform="translate(88 88) scale(1.3125)">
+
+  <title id="s164-title">EPOS VZN A2 — Soft tip</title>
+  <!-- Same merged path, with a rounded forward tip. -->
+  <path fill="#FFFFFF" d="M104 42 H152 L206 112 Q222 128 206 144 L152 214 H104 L166 128 Z"/>
+  <rect x="30" y="42" width="112" height="34" rx="17" fill="#FFFFFF"/>
+  <rect x="30" y="111" width="148" height="34" rx="17" fill="#FFFFFF"/>
+  <rect x="30" y="180" width="112" height="34" rx="17" fill="#FFFFFF"/>
+
+  </g>
+</svg>
+</g><text x="624.667" y="744" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">64px</text><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="682.667" y="692" width="32" height="32" preserveAspectRatio="xMidYMid meet">
+  <title id="s132-title">a2-soft-tip tile</title>
+  <defs>
+    <linearGradient id="s132-tile" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#F01F25"/>
+      <stop offset="0.45" stop-color="#EF7124"/>
+      <stop offset="1" stop-color="#F19B22"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#s132-tile)"/>
+  <g transform="translate(88 88) scale(1.3125)">
+
+  <title id="s132-title">EPOS VZN A2 — Soft tip</title>
+  <!-- Same merged path, with a rounded forward tip. -->
+  <path fill="#FFFFFF" d="M104 42 H152 L206 112 Q222 128 206 144 L152 214 H104 L166 128 Z"/>
+  <rect x="30" y="42" width="112" height="34" rx="17" fill="#FFFFFF"/>
+  <rect x="30" y="111" width="148" height="34" rx="17" fill="#FFFFFF"/>
+  <rect x="30" y="180" width="112" height="34" rx="17" fill="#FFFFFF"/>
+
+  </g>
+</svg>
+</g><text x="698.667" y="744" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">32px</text><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="740.667" y="708" width="16" height="16" preserveAspectRatio="xMidYMid meet">
+  <title id="s116-title">a2-soft-tip tile</title>
+  <defs>
+    <linearGradient id="s116-tile" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#F01F25"/>
+      <stop offset="0.45" stop-color="#EF7124"/>
+      <stop offset="1" stop-color="#F19B22"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#s116-tile)"/>
+  <g transform="translate(88 88) scale(1.3125)">
+
+  <title id="s116-title">EPOS VZN A2 — Soft tip</title>
+  <!-- Same merged path, with a rounded forward tip. -->
+  <path fill="#FFFFFF" d="M104 42 H152 L206 112 Q222 128 206 144 L152 214 H104 L166 128 Z"/>
+  <rect x="30" y="42" width="112" height="34" rx="17" fill="#FFFFFF"/>
+  <rect x="30" y="111" width="148" height="34" rx="17" fill="#FFFFFF"/>
+  <rect x="30" y="180" width="112" height="34" rx="17" fill="#FFFFFF"/>
+
+  </g>
+</svg>
+</g><text x="748.667" y="744" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">16px</text><text x="592.6666666666667" y="780" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#161616">B · Soft tip</text><text x="592.6666666666667" y="814" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#555">Same merged path, with a rounded forward</text><text x="592.6666666666667" y="840" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#555">tip.</text><rect x="1065.33" y="150" width="474.667" height="774" rx="18" fill="#fff" stroke="#e4e4e0" stroke-width="1"/><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="1095.33" y="190" width="414.667" height="300" preserveAspectRatio="xMidYMid meet">
+  <title id="c2-title">a6-filled-head tile</title>
+  <defs>
+    <linearGradient id="c2-tile" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#F01F25"/>
+      <stop offset="0.45" stop-color="#EF7124"/>
+      <stop offset="1" stop-color="#F19B22"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#c2-tile)"/>
+  <g transform="translate(88 88) scale(1.3125)">
+
+  <title id="c2-title">EPOS VZN A6 — Filled head</title>
+  <!-- Path bars merge into a solid forward head, closer to the sample silhouette. -->
+  <path fill="#FFFFFF" d="M118 46 H156 L222 118 Q230 128 222 138 L156 210 H118 Z"/>
+  <rect x="28" y="46" width="118" height="32" rx="16" fill="#FFFFFF"/>
+  <rect x="28" y="112" width="130" height="32" rx="16" fill="#FFFFFF"/>
+  <rect x="28" y="178" width="118" height="32" rx="16" fill="#FFFFFF"/>
+
+  </g>
+</svg>
+</g><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 778 256" x="1095.33" y="514" width="414.667" height="120" preserveAspectRatio="xMidYMid meet">
+  <title id="l2-title">EPOS VZN a6, mark between the words</title>
+  <rect width="778" height="256" fill="#111111"/>
+  <path fill="#FFFFFF" transform="translate(24.00 88.00) scale(1.0500)" d="M0 0 H58 V14 H14 V33 H50 V47 H14 V66 H58 V80 H0 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" transform="translate(95.40 88.00) scale(1.0500)" d="M0 0 H34 C48 0 56 10 56 24 C56 38 48 48 34 48 H14 V80 H0 Z M14 14 V34 H32 C38 34 42 30 42 24 C42 18 38 14 32 14 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" transform="translate(164.70 88.00) scale(1.0500)" d="M36 0 C56 0 72 16 72 40 C72 64 56 80 36 80 C16 80 0 64 0 40 C0 16 16 0 36 0 Z M36 14 C26 14 16 24 16 40 C16 56 26 66 36 66 C46 66 56 56 56 40 C56 24 46 14 36 14 Z"/>
+  <path fill="#FFFFFF" transform="translate(250.80 88.00) scale(1.0500)" d="M50 16 C46 6 36 0 24 0 C10 0 0 8 0 20 C0 32 8 38 24 42 C36 45 42 48 42 56 C42 64 34 68 24 68 C14 68 8 62 6 54 L0 60 C4 74 14 80 26 80 C42 80 54 70 54 56 C54 42 44 36 28 32 C16 29 12 26 12 20 C12 12 18 10 26 10 C34 10 40 14 42 20 Z"/>
+  <g transform="translate(342.20 62) scale(0.257812)">
+    
+  <title id="l2-title">a6-filled-head tile</title>
+  <defs>
+    <linearGradient id="l2-tile-a6" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#F01F25"/>
+      <stop offset="0.45" stop-color="#EF7124"/>
+      <stop offset="1" stop-color="#F19B22"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#l2-tile-a6)"/>
+  <g transform="translate(88 88) scale(1.3125)">
+
+  <title id="l2-title">EPOS VZN A6 — Filled head</title>
+  <!-- Path bars merge into a solid forward head, closer to the sample silhouette. -->
+  <path fill="#FFFFFF" d="M118 46 H156 L222 118 Q230 128 222 138 L156 210 H118 Z"/>
+  <rect x="28" y="46" width="118" height="32" rx="16" fill="#FFFFFF"/>
+  <rect x="28" y="112" width="130" height="32" rx="16" fill="#FFFFFF"/>
+  <rect x="28" y="178" width="118" height="32" rx="16" fill="#FFFFFF"/>
+
+  </g>
+
+  </g>
+  <path fill="#FFFFFF" transform="translate(494.20 88.00) scale(1.0500)" d="M0 0 H20 L46 62 L72 0 H92 L56 80 H36 Z"/>
+  <path fill="#FFFFFF" transform="translate(601.30 88.00) scale(1.0500)" d="M0 0 H58 V14 H22 L58 66 V80 H0 V66 H36 L0 14 Z"/>
+  <path fill="#FFFFFF" transform="translate(672.70 88.00) scale(1.0500)" d="M0 0 H14 V52 L54 0 H68 V80 H54 V28 L14 80 H0 Z"/>
+</svg>
+</g><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="1095.33" y="660" width="64" height="64" preserveAspectRatio="xMidYMid meet">
+  <title id="s264-title">a6-filled-head tile</title>
+  <defs>
+    <linearGradient id="s264-tile" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#F01F25"/>
+      <stop offset="0.45" stop-color="#EF7124"/>
+      <stop offset="1" stop-color="#F19B22"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#s264-tile)"/>
+  <g transform="translate(88 88) scale(1.3125)">
+
+  <title id="s264-title">EPOS VZN A6 — Filled head</title>
+  <!-- Path bars merge into a solid forward head, closer to the sample silhouette. -->
+  <path fill="#FFFFFF" d="M118 46 H156 L222 118 Q230 128 222 138 L156 210 H118 Z"/>
+  <rect x="28" y="46" width="118" height="32" rx="16" fill="#FFFFFF"/>
+  <rect x="28" y="112" width="130" height="32" rx="16" fill="#FFFFFF"/>
+  <rect x="28" y="178" width="118" height="32" rx="16" fill="#FFFFFF"/>
+
+  </g>
+</svg>
+</g><text x="1127.33" y="744" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">64px</text><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="1185.33" y="692" width="32" height="32" preserveAspectRatio="xMidYMid meet">
+  <title id="s232-title">a6-filled-head tile</title>
+  <defs>
+    <linearGradient id="s232-tile" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#F01F25"/>
+      <stop offset="0.45" stop-color="#EF7124"/>
+      <stop offset="1" stop-color="#F19B22"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#s232-tile)"/>
+  <g transform="translate(88 88) scale(1.3125)">
+
+  <title id="s232-title">EPOS VZN A6 — Filled head</title>
+  <!-- Path bars merge into a solid forward head, closer to the sample silhouette. -->
+  <path fill="#FFFFFF" d="M118 46 H156 L222 118 Q230 128 222 138 L156 210 H118 Z"/>
+  <rect x="28" y="46" width="118" height="32" rx="16" fill="#FFFFFF"/>
+  <rect x="28" y="112" width="130" height="32" rx="16" fill="#FFFFFF"/>
+  <rect x="28" y="178" width="118" height="32" rx="16" fill="#FFFFFF"/>
+
+  </g>
+</svg>
+</g><text x="1201.33" y="744" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">32px</text><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="1243.33" y="708" width="16" height="16" preserveAspectRatio="xMidYMid meet">
+  <title id="s216-title">a6-filled-head tile</title>
+  <defs>
+    <linearGradient id="s216-tile" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#F01F25"/>
+      <stop offset="0.45" stop-color="#EF7124"/>
+      <stop offset="1" stop-color="#F19B22"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#s216-tile)"/>
+  <g transform="translate(88 88) scale(1.3125)">
+
+  <title id="s216-title">EPOS VZN A6 — Filled head</title>
+  <!-- Path bars merge into a solid forward head, closer to the sample silhouette. -->
+  <path fill="#FFFFFF" d="M118 46 H156 L222 118 Q230 128 222 138 L156 210 H118 Z"/>
+  <rect x="28" y="46" width="118" height="32" rx="16" fill="#FFFFFF"/>
+  <rect x="28" y="112" width="130" height="32" rx="16" fill="#FFFFFF"/>
+  <rect x="28" y="178" width="118" height="32" rx="16" fill="#FFFFFF"/>
+
+  </g>
+</svg>
+</g><text x="1251.33" y="744" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">16px</text><text x="1095.3333333333335" y="780" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#161616">C · Filled head</text><text x="1095.3333333333335" y="814" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#555">Bars merge into a solid forward head.</text><rect x="60" y="952" width="474.667" height="774" rx="18" fill="#fff" stroke="#e4e4e0" stroke-width="1"/><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="90" y="992" width="414.667" height="300" preserveAspectRatio="xMidYMid meet">
+  <title id="c3-title">p5-open-path tile</title>
+  <defs>
+    <linearGradient id="c3-tile" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#F01F25"/>
+      <stop offset="0.45" stop-color="#EF7124"/>
+      <stop offset="1" stop-color="#F19B22"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#c3-tile)"/>
+  <g transform="translate(88 88) scale(1.3125)">
+
+  <title id="c3-title">EPOS VZN P5 — Open path pin</title>
+  <defs>
+    <clipPath id="c3-pin">
+      <path d="M128 228 L67.16 140.12 A74 74 0 1 1 188.84 140.12 Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#c3-pin)">
+    <path fill="#FFFFFF" fill-rule="evenodd" d="M128 228 L67.16 140.12 A74 74 0 1 1 188.84 140.12 Z M89.3 16.7 L169.3 96.7 L146.7 119.3 L66.7 39.3 Z"/>
+  </g>
+
+  </g>
+</svg>
+</g><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 778 256" x="90" y="1316" width="414.667" height="120" preserveAspectRatio="xMidYMid meet">
+  <title id="l3-title">EPOS VZN p5, mark between the words</title>
+  <rect width="778" height="256" fill="#111111"/>
+  <path fill="#FFFFFF" transform="translate(24.00 88.00) scale(1.0500)" d="M0 0 H58 V14 H14 V33 H50 V47 H14 V66 H58 V80 H0 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" transform="translate(95.40 88.00) scale(1.0500)" d="M0 0 H34 C48 0 56 10 56 24 C56 38 48 48 34 48 H14 V80 H0 Z M14 14 V34 H32 C38 34 42 30 42 24 C42 18 38 14 32 14 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" transform="translate(164.70 88.00) scale(1.0500)" d="M36 0 C56 0 72 16 72 40 C72 64 56 80 36 80 C16 80 0 64 0 40 C0 16 16 0 36 0 Z M36 14 C26 14 16 24 16 40 C16 56 26 66 36 66 C46 66 56 56 56 40 C56 24 46 14 36 14 Z"/>
+  <path fill="#FFFFFF" transform="translate(250.80 88.00) scale(1.0500)" d="M50 16 C46 6 36 0 24 0 C10 0 0 8 0 20 C0 32 8 38 24 42 C36 45 42 48 42 56 C42 64 34 68 24 68 C14 68 8 62 6 54 L0 60 C4 74 14 80 26 80 C42 80 54 70 54 56 C54 42 44 36 28 32 C16 29 12 26 12 20 C12 12 18 10 26 10 C34 10 40 14 42 20 Z"/>
+  <g transform="translate(342.20 62) scale(0.257812)">
+    
+  <title id="l3-title">p5-open-path tile</title>
+  <defs>
+    <linearGradient id="l3-tile-p5" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#F01F25"/>
+      <stop offset="0.45" stop-color="#EF7124"/>
+      <stop offset="1" stop-color="#F19B22"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#l3-tile-p5)"/>
+  <g transform="translate(88 88) scale(1.3125)">
+
+  <title id="l3-title">EPOS VZN P5 — Open path pin</title>
+  <defs>
+    <clipPath id="l3-pin">
+      <path d="M128 228 L67.16 140.12 A74 74 0 1 1 188.84 140.12 Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#l3-pin)">
+    <path fill="#FFFFFF" fill-rule="evenodd" d="M128 228 L67.16 140.12 A74 74 0 1 1 188.84 140.12 Z M89.3 16.7 L169.3 96.7 L146.7 119.3 L66.7 39.3 Z"/>
+  </g>
+
+  </g>
+
+  </g>
+  <path fill="#FFFFFF" transform="translate(494.20 88.00) scale(1.0500)" d="M0 0 H20 L46 62 L72 0 H92 L56 80 H36 Z"/>
+  <path fill="#FFFFFF" transform="translate(601.30 88.00) scale(1.0500)" d="M0 0 H58 V14 H22 L58 66 V80 H0 V66 H36 L0 14 Z"/>
+  <path fill="#FFFFFF" transform="translate(672.70 88.00) scale(1.0500)" d="M0 0 H14 V52 L54 0 H68 V80 H54 V28 L14 80 H0 Z"/>
+</svg>
+</g><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="90" y="1462" width="64" height="64" preserveAspectRatio="xMidYMid meet">
+  <title id="s364-title">p5-open-path tile</title>
+  <defs>
+    <linearGradient id="s364-tile" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#F01F25"/>
+      <stop offset="0.45" stop-color="#EF7124"/>
+      <stop offset="1" stop-color="#F19B22"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#s364-tile)"/>
+  <g transform="translate(88 88) scale(1.3125)">
+
+  <title id="s364-title">EPOS VZN P5 — Open path pin</title>
+  <defs>
+    <clipPath id="s364-pin">
+      <path d="M128 228 L67.16 140.12 A74 74 0 1 1 188.84 140.12 Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#s364-pin)">
+    <path fill="#FFFFFF" fill-rule="evenodd" d="M128 228 L67.16 140.12 A74 74 0 1 1 188.84 140.12 Z M89.3 16.7 L169.3 96.7 L146.7 119.3 L66.7 39.3 Z"/>
+  </g>
+
+  </g>
+</svg>
+</g><text x="122" y="1546" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">64px</text><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="180" y="1494" width="32" height="32" preserveAspectRatio="xMidYMid meet">
+  <title id="s332-title">p5-open-path tile</title>
+  <defs>
+    <linearGradient id="s332-tile" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#F01F25"/>
+      <stop offset="0.45" stop-color="#EF7124"/>
+      <stop offset="1" stop-color="#F19B22"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#s332-tile)"/>
+  <g transform="translate(88 88) scale(1.3125)">
+
+  <title id="s332-title">EPOS VZN P5 — Open path pin</title>
+  <defs>
+    <clipPath id="s332-pin">
+      <path d="M128 228 L67.16 140.12 A74 74 0 1 1 188.84 140.12 Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#s332-pin)">
+    <path fill="#FFFFFF" fill-rule="evenodd" d="M128 228 L67.16 140.12 A74 74 0 1 1 188.84 140.12 Z M89.3 16.7 L169.3 96.7 L146.7 119.3 L66.7 39.3 Z"/>
+  </g>
+
+  </g>
+</svg>
+</g><text x="196" y="1546" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">32px</text><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="238" y="1510" width="16" height="16" preserveAspectRatio="xMidYMid meet">
+  <title id="s316-title">p5-open-path tile</title>
+  <defs>
+    <linearGradient id="s316-tile" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#F01F25"/>
+      <stop offset="0.45" stop-color="#EF7124"/>
+      <stop offset="1" stop-color="#F19B22"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#s316-tile)"/>
+  <g transform="translate(88 88) scale(1.3125)">
+
+  <title id="s316-title">EPOS VZN P5 — Open path pin</title>
+  <defs>
+    <clipPath id="s316-pin">
+      <path d="M128 228 L67.16 140.12 A74 74 0 1 1 188.84 140.12 Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#s316-pin)">
+    <path fill="#FFFFFF" fill-rule="evenodd" d="M128 228 L67.16 140.12 A74 74 0 1 1 188.84 140.12 Z M89.3 16.7 L169.3 96.7 L146.7 119.3 L66.7 39.3 Z"/>
+  </g>
+
+  </g>
+</svg>
+</g><text x="246" y="1546" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">16px</text><text x="90.0" y="1582" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#161616">D · Open path pin</text><text x="90.0" y="1616" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#555">A forward path cut opens the pin, like the</text><text x="90.0" y="1642" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#555">new example.</text><rect x="562.667" y="952" width="474.667" height="774" rx="18" fill="#fff" stroke="#e4e4e0" stroke-width="1"/><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="592.667" y="992" width="414.667" height="300" preserveAspectRatio="xMidYMid meet">
+  <title id="c4-title">p2-bar-pin tile</title>
+  <defs>
+    <linearGradient id="c4-tile" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#F01F25"/>
+      <stop offset="0.45" stop-color="#EF7124"/>
+      <stop offset="1" stop-color="#F19B22"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#c4-tile)"/>
+  <g transform="translate(88 88) scale(1.3125)">
+
+  <title id="c4-title">EPOS VZN P2 — Bar pin</title>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M128.00 228.00 L67.16 140.12 A74.00 74.00 0 1 1 188.84 140.12 Z
+    M98 64 H158 A10 10 0 0 1 158 84 H98 A10 10 0 0 1 98 64 Z
+    M88 94 H168 A10 10 0 0 1 168 114 H88 A10 10 0 0 1 88 94 Z
+    M98 124 H158 A10 10 0 0 1 158 144 H98 A10 10 0 0 1 98 124 Z"/>
+
+  </g>
+</svg>
+</g><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 778 256" x="592.667" y="1316" width="414.667" height="120" preserveAspectRatio="xMidYMid meet">
+  <title id="l4-title">EPOS VZN p2, mark between the words</title>
+  <rect width="778" height="256" fill="#111111"/>
+  <path fill="#FFFFFF" transform="translate(24.00 88.00) scale(1.0500)" d="M0 0 H58 V14 H14 V33 H50 V47 H14 V66 H58 V80 H0 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" transform="translate(95.40 88.00) scale(1.0500)" d="M0 0 H34 C48 0 56 10 56 24 C56 38 48 48 34 48 H14 V80 H0 Z M14 14 V34 H32 C38 34 42 30 42 24 C42 18 38 14 32 14 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" transform="translate(164.70 88.00) scale(1.0500)" d="M36 0 C56 0 72 16 72 40 C72 64 56 80 36 80 C16 80 0 64 0 40 C0 16 16 0 36 0 Z M36 14 C26 14 16 24 16 40 C16 56 26 66 36 66 C46 66 56 56 56 40 C56 24 46 14 36 14 Z"/>
+  <path fill="#FFFFFF" transform="translate(250.80 88.00) scale(1.0500)" d="M50 16 C46 6 36 0 24 0 C10 0 0 8 0 20 C0 32 8 38 24 42 C36 45 42 48 42 56 C42 64 34 68 24 68 C14 68 8 62 6 54 L0 60 C4 74 14 80 26 80 C42 80 54 70 54 56 C54 42 44 36 28 32 C16 29 12 26 12 20 C12 12 18 10 26 10 C34 10 40 14 42 20 Z"/>
+  <g transform="translate(342.20 62) scale(0.257812)">
+    
+  <title id="l4-title">p2-bar-pin tile</title>
+  <defs>
+    <linearGradient id="l4-tile-p2" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#F01F25"/>
+      <stop offset="0.45" stop-color="#EF7124"/>
+      <stop offset="1" stop-color="#F19B22"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#l4-tile-p2)"/>
+  <g transform="translate(88 88) scale(1.3125)">
+
+  <title id="l4-title">EPOS VZN P2 — Bar pin</title>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M128.00 228.00 L67.16 140.12 A74.00 74.00 0 1 1 188.84 140.12 Z
+    M98 64 H158 A10 10 0 0 1 158 84 H98 A10 10 0 0 1 98 64 Z
+    M88 94 H168 A10 10 0 0 1 168 114 H88 A10 10 0 0 1 88 94 Z
+    M98 124 H158 A10 10 0 0 1 158 144 H98 A10 10 0 0 1 98 124 Z"/>
+
+  </g>
+
+  </g>
+  <path fill="#FFFFFF" transform="translate(494.20 88.00) scale(1.0500)" d="M0 0 H20 L46 62 L72 0 H92 L56 80 H36 Z"/>
+  <path fill="#FFFFFF" transform="translate(601.30 88.00) scale(1.0500)" d="M0 0 H58 V14 H22 L58 66 V80 H0 V66 H36 L0 14 Z"/>
+  <path fill="#FFFFFF" transform="translate(672.70 88.00) scale(1.0500)" d="M0 0 H14 V52 L54 0 H68 V80 H54 V28 L14 80 H0 Z"/>
+</svg>
+</g><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="592.667" y="1462" width="64" height="64" preserveAspectRatio="xMidYMid meet">
+  <title id="s464-title">p2-bar-pin tile</title>
+  <defs>
+    <linearGradient id="s464-tile" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#F01F25"/>
+      <stop offset="0.45" stop-color="#EF7124"/>
+      <stop offset="1" stop-color="#F19B22"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#s464-tile)"/>
+  <g transform="translate(88 88) scale(1.3125)">
+
+  <title id="s464-title">EPOS VZN P2 — Bar pin</title>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M128.00 228.00 L67.16 140.12 A74.00 74.00 0 1 1 188.84 140.12 Z
+    M98 64 H158 A10 10 0 0 1 158 84 H98 A10 10 0 0 1 98 64 Z
+    M88 94 H168 A10 10 0 0 1 168 114 H88 A10 10 0 0 1 88 94 Z
+    M98 124 H158 A10 10 0 0 1 158 144 H98 A10 10 0 0 1 98 124 Z"/>
+
+  </g>
+</svg>
+</g><text x="624.667" y="1546" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">64px</text><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="682.667" y="1494" width="32" height="32" preserveAspectRatio="xMidYMid meet">
+  <title id="s432-title">p2-bar-pin tile</title>
+  <defs>
+    <linearGradient id="s432-tile" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#F01F25"/>
+      <stop offset="0.45" stop-color="#EF7124"/>
+      <stop offset="1" stop-color="#F19B22"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#s432-tile)"/>
+  <g transform="translate(88 88) scale(1.3125)">
+
+  <title id="s432-title">EPOS VZN P2 — Bar pin</title>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M128.00 228.00 L67.16 140.12 A74.00 74.00 0 1 1 188.84 140.12 Z
+    M98 64 H158 A10 10 0 0 1 158 84 H98 A10 10 0 0 1 98 64 Z
+    M88 94 H168 A10 10 0 0 1 168 114 H88 A10 10 0 0 1 88 94 Z
+    M98 124 H158 A10 10 0 0 1 158 144 H98 A10 10 0 0 1 98 124 Z"/>
+
+  </g>
+</svg>
+</g><text x="698.667" y="1546" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">32px</text><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="740.667" y="1510" width="16" height="16" preserveAspectRatio="xMidYMid meet">
+  <title id="s416-title">p2-bar-pin tile</title>
+  <defs>
+    <linearGradient id="s416-tile" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#F01F25"/>
+      <stop offset="0.45" stop-color="#EF7124"/>
+      <stop offset="1" stop-color="#F19B22"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#s416-tile)"/>
+  <g transform="translate(88 88) scale(1.3125)">
+
+  <title id="s416-title">EPOS VZN P2 — Bar pin</title>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M128.00 228.00 L67.16 140.12 A74.00 74.00 0 1 1 188.84 140.12 Z
+    M98 64 H158 A10 10 0 0 1 158 84 H98 A10 10 0 0 1 98 64 Z
+    M88 94 H168 A10 10 0 0 1 168 114 H88 A10 10 0 0 1 88 94 Z
+    M98 124 H158 A10 10 0 0 1 158 144 H98 A10 10 0 0 1 98 124 Z"/>
+
+  </g>
+</svg>
+</g><text x="748.667" y="1546" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">16px</text><text x="592.6666666666667" y="1582" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#161616">E · Bar pin</text><text x="592.6666666666667" y="1616" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#555">The merged-path bars cut into a location</text><text x="592.6666666666667" y="1642" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#555">pin.</text><rect x="1065.33" y="952" width="474.667" height="774" rx="18" fill="#fff" stroke="#e4e4e0" stroke-width="1"/><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="1095.33" y="992" width="414.667" height="300" preserveAspectRatio="xMidYMid meet">
+  <title id="c5-title">p4-chevron-pin tile</title>
+  <defs>
+    <linearGradient id="c5-tile" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#F01F25"/>
+      <stop offset="0.45" stop-color="#EF7124"/>
+      <stop offset="1" stop-color="#F19B22"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#c5-tile)"/>
+  <g transform="translate(88 88) scale(1.3125)">
+
+  <title id="c5-title">EPOS VZN P4 — Chevron pin</title>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M128.00 228.00 L67.16 140.12 A74.00 74.00 0 1 1 188.84 140.12 Z M104 78 H128 L156 108 L128 138 H104 L132 108 Z"/>
+
+  </g>
+</svg>
+</g><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 778 256" x="1095.33" y="1316" width="414.667" height="120" preserveAspectRatio="xMidYMid meet">
+  <title id="l5-title">EPOS VZN p4, mark between the words</title>
+  <rect width="778" height="256" fill="#111111"/>
+  <path fill="#FFFFFF" transform="translate(24.00 88.00) scale(1.0500)" d="M0 0 H58 V14 H14 V33 H50 V47 H14 V66 H58 V80 H0 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" transform="translate(95.40 88.00) scale(1.0500)" d="M0 0 H34 C48 0 56 10 56 24 C56 38 48 48 34 48 H14 V80 H0 Z M14 14 V34 H32 C38 34 42 30 42 24 C42 18 38 14 32 14 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" transform="translate(164.70 88.00) scale(1.0500)" d="M36 0 C56 0 72 16 72 40 C72 64 56 80 36 80 C16 80 0 64 0 40 C0 16 16 0 36 0 Z M36 14 C26 14 16 24 16 40 C16 56 26 66 36 66 C46 66 56 56 56 40 C56 24 46 14 36 14 Z"/>
+  <path fill="#FFFFFF" transform="translate(250.80 88.00) scale(1.0500)" d="M50 16 C46 6 36 0 24 0 C10 0 0 8 0 20 C0 32 8 38 24 42 C36 45 42 48 42 56 C42 64 34 68 24 68 C14 68 8 62 6 54 L0 60 C4 74 14 80 26 80 C42 80 54 70 54 56 C54 42 44 36 28 32 C16 29 12 26 12 20 C12 12 18 10 26 10 C34 10 40 14 42 20 Z"/>
+  <g transform="translate(342.20 62) scale(0.257812)">
+    
+  <title id="l5-title">p4-chevron-pin tile</title>
+  <defs>
+    <linearGradient id="l5-tile-p4" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#F01F25"/>
+      <stop offset="0.45" stop-color="#EF7124"/>
+      <stop offset="1" stop-color="#F19B22"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#l5-tile-p4)"/>
+  <g transform="translate(88 88) scale(1.3125)">
+
+  <title id="l5-title">EPOS VZN P4 — Chevron pin</title>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M128.00 228.00 L67.16 140.12 A74.00 74.00 0 1 1 188.84 140.12 Z M104 78 H128 L156 108 L128 138 H104 L132 108 Z"/>
+
+  </g>
+
+  </g>
+  <path fill="#FFFFFF" transform="translate(494.20 88.00) scale(1.0500)" d="M0 0 H20 L46 62 L72 0 H92 L56 80 H36 Z"/>
+  <path fill="#FFFFFF" transform="translate(601.30 88.00) scale(1.0500)" d="M0 0 H58 V14 H22 L58 66 V80 H0 V66 H36 L0 14 Z"/>
+  <path fill="#FFFFFF" transform="translate(672.70 88.00) scale(1.0500)" d="M0 0 H14 V52 L54 0 H68 V80 H54 V28 L14 80 H0 Z"/>
+</svg>
+</g><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="1095.33" y="1462" width="64" height="64" preserveAspectRatio="xMidYMid meet">
+  <title id="s564-title">p4-chevron-pin tile</title>
+  <defs>
+    <linearGradient id="s564-tile" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#F01F25"/>
+      <stop offset="0.45" stop-color="#EF7124"/>
+      <stop offset="1" stop-color="#F19B22"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#s564-tile)"/>
+  <g transform="translate(88 88) scale(1.3125)">
+
+  <title id="s564-title">EPOS VZN P4 — Chevron pin</title>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M128.00 228.00 L67.16 140.12 A74.00 74.00 0 1 1 188.84 140.12 Z M104 78 H128 L156 108 L128 138 H104 L132 108 Z"/>
+
+  </g>
+</svg>
+</g><text x="1127.33" y="1546" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">64px</text><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="1185.33" y="1494" width="32" height="32" preserveAspectRatio="xMidYMid meet">
+  <title id="s532-title">p4-chevron-pin tile</title>
+  <defs>
+    <linearGradient id="s532-tile" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#F01F25"/>
+      <stop offset="0.45" stop-color="#EF7124"/>
+      <stop offset="1" stop-color="#F19B22"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#s532-tile)"/>
+  <g transform="translate(88 88) scale(1.3125)">
+
+  <title id="s532-title">EPOS VZN P4 — Chevron pin</title>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M128.00 228.00 L67.16 140.12 A74.00 74.00 0 1 1 188.84 140.12 Z M104 78 H128 L156 108 L128 138 H104 L132 108 Z"/>
+
+  </g>
+</svg>
+</g><text x="1201.33" y="1546" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">32px</text><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 512 512" x="1243.33" y="1510" width="16" height="16" preserveAspectRatio="xMidYMid meet">
+  <title id="s516-title">p4-chevron-pin tile</title>
+  <defs>
+    <linearGradient id="s516-tile" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#F01F25"/>
+      <stop offset="0.45" stop-color="#EF7124"/>
+      <stop offset="1" stop-color="#F19B22"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#s516-tile)"/>
+  <g transform="translate(88 88) scale(1.3125)">
+
+  <title id="s516-title">EPOS VZN P4 — Chevron pin</title>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M128.00 228.00 L67.16 140.12 A74.00 74.00 0 1 1 188.84 140.12 Z M104 78 H128 L156 108 L128 138 H104 L132 108 Z"/>
+
+  </g>
+</svg>
+</g><text x="1251.33" y="1546" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">16px</text><text x="1095.3333333333335" y="1582" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#161616">F · Chevron pin</text><text x="1095.3333333333335" y="1616" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#555">The A chevron cut into a location pin.</text></svg>

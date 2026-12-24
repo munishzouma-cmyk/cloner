@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">EPOS VZN A6 — Filled head</title>
+  <!-- Path bars merge into a solid forward head, closer to the sample silhouette. -->
+  <path fill="#111111" d="M118 46 H156 L222 118 Q230 128 222 138 L156 210 H118 Z"/>
+  <rect x="28" y="46" width="118" height="32" rx="16" fill="#111111"/>
+  <rect x="28" y="112" width="130" height="32" rx="16" fill="#111111"/>
+  <rect x="28" y="178" width="118" height="32" rx="16" fill="#111111"/>
+</svg>

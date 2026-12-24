@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">EPOS VZN concept C — Ranked V</title>
+  <!-- Left stroke of a 60° V is three ranking bands; right stroke stays solid. -->
+  <path fill="#111111" d="M21.77 36.00 L57.77 36.00 L77.17 78.00 L41.91 78.00 Z"/>
+  <path fill="#111111" d="M50.54 96.00 L85.49 96.00 L104.90 138.00 L70.68 138.00 Z"/>
+  <path fill="#111111" d="M79.31 156.00 L113.21 156.00 L142.79 220.00 L110.00 220.00 Z"/>
+  <path fill="#111111" d="M128.00 188.00 L198.23 36.00 L234.23 36.00 L146.00 220.00 L110.00 220.00 Z"/>
+</svg>

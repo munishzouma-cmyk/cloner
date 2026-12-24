@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">EPOS VZN concept A — Merged path</title>
+  <!-- Path bars overlap the chevron so the mark is one merged silhouette. -->
+  <path fill="#111111" d="M108 44 H158 L224 128 L158 212 H108 L174 128 Z"/>
+  <rect x="28" y="44" width="118" height="32" rx="16" fill="#111111"/>
+  <rect x="28" y="112" width="158" height="32" rx="16" fill="#111111"/>
+  <rect x="28" y="180" width="118" height="32" rx="16" fill="#111111"/>
+</svg>

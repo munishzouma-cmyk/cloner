@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">EPOS VZN M2 — Centre V</title>
+  <!-- A bold V is a left-right palindrome and sits evenly between the two words. -->
+  <path fill="#111111" d="M32 36 H82 L128 148 L174 36 H224 L156 220 H100 Z"/>
+</svg>

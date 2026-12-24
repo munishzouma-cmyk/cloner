@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">EPOS VZN concept B — Path badge</title>
+  <!-- Badge with a route cut through it. The opening on the right is the path leaving the mark. -->
+  <path fill="#111111" fill-rule="evenodd" d="M128 22 A106 106 0 1 1 127.9 22 Z M78 68 H114 L128 148 L142 68 H178 L150 196 H106 Z"/>
+</svg>

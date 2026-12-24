@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">EPOS VZN M6 — Rank bars</title>
+  <!-- Three centred bars with matching rounded ends. -->
+  <rect x="56" y="44" width="144" height="36" rx="18" fill="#111111"/>
+  <rect x="28" y="110" width="200" height="36" rx="18" fill="#111111"/>
+  <rect x="56" y="176" width="144" height="36" rx="18" fill="#111111"/>
+</svg>

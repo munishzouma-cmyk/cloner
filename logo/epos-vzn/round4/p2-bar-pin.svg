@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">EPOS VZN P2 — Bar pin</title>
+  <path fill="#111111" fill-rule="evenodd" d="M128.00 228.00 L67.16 140.12 A74.00 74.00 0 1 1 188.84 140.12 Z
+    M98 64 H158 A10 10 0 0 1 158 84 H98 A10 10 0 0 1 98 64 Z
+    M88 94 H168 A10 10 0 0 1 168 114 H88 A10 10 0 0 1 88 94 Z
+    M98 124 H158 A10 10 0 0 1 158 144 H98 A10 10 0 0 1 98 124 Z"/>
+</svg>
