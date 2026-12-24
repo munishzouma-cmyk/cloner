@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">EPOS VZN concept B — EV lock</title>
+  <!-- E and V share weight. Middle arm of E reaches toward the V. Centred. -->
+  <path fill="#111111" d="M18 38 H106 V74 H54 V110 H118 V146 H54 V182 H106 V218 H18 Z"/>
+  <path fill="#111111" d="M130 38 H166 L186 154 L206 38 H238 L200 218 H164 Z"/>
+</svg>
