@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">EPOS VZN P5 — Open path pin</title>
+  <defs>
+    <clipPath id="pin">
+      <path d="M128 228 L67.16 140.12 A74 74 0 1 1 188.84 140.12 Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#pin)">
+    <path fill="#111111" fill-rule="evenodd" d="M128 228 L67.16 140.12 A74 74 0 1 1 188.84 140.12 Z M89.3 16.7 L169.3 96.7 L146.7 119.3 L66.7 39.3 Z"/>
+  </g>
+</svg>
